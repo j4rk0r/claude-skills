@@ -1,0 +1,45 @@
+# Negociación y precio
+
+## 1. Valor antes que precio
+- Si el valor percibido es bajo, cualquier precio parece alto. Ejemplo ilustrativo: un restaurante económico con raciones escasas, mal servicio y local descuidado parece caro aunque cobre poco.
+- Subir el valor con extras reales: «Además, formamos a su equipo cada trimestre. Además, tiene soporte prioritario…».
+- Por mensaje: no dar el precio hasta que el cliente haya entendido el valor o la solución.
+
+## 2. Decir el precio con seguridad
+Sin titubeos ni justificaciones: «El conjunto son [importe], con todo lo que hemos visto incluido». Decirlo con miedo invita a regatear.
+
+## 3. ¿Se toca el precio? Recomendación
+- **De entrada, no.** Se negocia por intereses y con extras, no con rebajas. Nunca bajar sin que lo pidan.
+- **Como último recurso, una rebaja pequeña y a cambio de algo:** volumen, pago adelantado, plazo de compromiso, testimonio o caso de éxito. Nunca la cifra que pide el cliente.
+- Ejemplo ilustrativo: si el cliente pide un 20 % menos, se mantiene el precio y se ofrece un extra; si aun así hace falta, se concede un 2-3 % con una condición.
+
+## 4. Margen máximo de negociación
+Antes de sentarse, decidir hasta dónde, hasta cuándo y a cambio de qué se puede ceder. Darlo por escrito al equipo («qué se puede ceder y conceder, y hasta dónde») y practicarlo, en lugar de pedirle que negocie con las manos vacías.
+
+## 5. Ceder y conceder
+- **Ceder:** el cliente pide algo; das algo que no es precio y que ya está en tu coste, con condición. «Le incluyo el envío y lo paga en dos plazos, si deja la reserva hecha hoy.»
+- **Conceder:** te adelantas sin que lo pida. «Para ayudarle a decidir, le incluyo la instalación. Solo le pido que lo reservemos hoy.»
+- Son recursos guardados para el momento adecuado, no para soltarlos al principio.
+- En B2B, con finanzas: «¿Qué puedo ofrecer que no me han pedido, pero que les va a interesar, para mantener el precio?» (una formación, un periodo de soporte ampliado).
+
+## 6. «Consúltalo con tu jefe y mañana me dices»
+Situación: un comprador quiere varias unidades a un precio muy inferior y presiona para que lo consultes.
+- Error: «lo consulto»; le confirma que es posible.
+- Alternativa: «El precio se mantiene, pero además vamos a hacer algo que le va a interesar» (formación, facilidades de pago, mantenimiento).
+- Aceptar enseguida exactamente el descuento pedido convierte a cualquiera en mal negociador.
+- Un vendedor que regala margen convierte productos rentables en una empresa que no lo es.
+
+## 7. Frases para el regateo
+- «Lo que sí puedo hacer para ayudarle es…» (nunca «no se puede»).
+- «Por volumen, claro que puedo ajustar algo. Para que sea posible, necesitaría…»
+- «Solo tengo esta cantidad»: alternativa que encaje o facilidades; si no, dejarlo ir bien.
+- Cuatro salidas al «es caro» en B2C: venta combinada, pago en una vez, condición de tiempo, garantía (ver `objeciones.md` §1).
+
+## 8. Intereses, no posiciones
+El ejemplo clásico de la naranja: discutiendo quién tiene derecho se bloquean; preguntando para qué la quiere cada uno, descubren que uno quiere la piel y el otro el zumo. Quien empieza habla más que el cliente y se aferra a su posición; quien negocia bien habla menos, pregunta más y filtra.
+
+## 9. B2B: compras negocia, quien sufre el problema decide
+Compras compara y presiona el precio; con finanzas se negocia con extras sin mover el precio; el cierre real se hace con quien tiene el problema en su área. Hablar de coste total: precio + mantenimiento + soporte + riesgos.
+
+## 10. Tres niveles de propuesta
+Llevar a la reunión una propuesta completa, una intermedia y una básica. Si el cliente necesita bajar el importe, se baja el alcance, no el precio de lo mismo.

@@ -44,6 +44,10 @@ npx skills add j4rk0r/claude-skills@milestone -y -g
 npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook -y -g
+```
+
 ## スキル一覧
 
 | スキル | 機能 |
@@ -56,6 +60,7 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 | **[lint-drupal-module](../skills/lint-drupal-module/)** | Drupal 11 モジュールの並列化された lint review。4つのソース — PHPStan level 5、PHPCS Drupal/DrupalPractice、`drupal-qa` エージェント(標準)、`drupal-security` エージェント(OWASP)を組み合わせる。完全モードまたはdiffモード。すべてを P0/P1/P2 アクション付きの単一の実行可能なレポートに統合。 |
 | **[milestone](skills/milestone/)** | 会話間で永続化する開発トラッカー。各マイルストーンは自己完結型カプセル：目標、ステータス付きサブタスク、決定、コード参照、コンテキストログ。Plan mode および全プランニングスキルと統合。 |
 | **[usage-tracker](../skills/usage-tracker/)** | 全ツール呼び出しを `~/.claude/usage.jsonl` に記録する PostToolUse フック。各ユーザーリクエストのコストをプロジェクト・セッション・日・ツール別に正確に把握。 |
+| **[sales-playbook](../skills/sales-playbook/)** | 実践的なセールスプレイブック（内容はスペイン語）：営業の各ステップへの助言、電話・WhatsApp スクリプト、反論処理、クロージング、値引きしない交渉、チーム育成、そして Claude が顧客役を演じてフェーズごとに採点するロールプレイ。 |
 
 ## skill-guard
 
@@ -501,6 +506,34 @@ usage-tracker がこれを解決します。PostToolUse フックがすべての
 
 ```bash
 npx skills add j4rk0r/claude-skills@usage-tracker --yes --global
+```
+
+---
+
+## sales-playbook
+
+> **「高い」「考えておきます」「また後で電話して」——多くの商談は価格ではなく、その次の一言で失われます。**
+
+sales-playbook は、その場で使えるエンドツーエンドの営業メソッドです。B2C とコンサルティング型 B2B の両方に対応。スキルの内容はスペイン語で書かれています。
+
+### できること
+
+- **助言**：集客、初回接触、ヒアリング、提案、反論、クロージング、交渉、フォローアップ、サービス、チームリーダーシップまで。症状ではなく原因を診断します。
+- **スクリプト**：電話、訪問、WhatsApp、ピッチ。実データを入れる箇所は [角括弧] で示します。
+- **19 の反論**とその診断・模範回答。
+- **値引きしない交渉**：事前に最大交渉幅を決め、「求められて譲る」と「先に譲る」を使い分け、譲歩には必ず条件を付けます。
+- **フォローアップ**：1 時間以内の返信、1・3・5・7 日目のシーケンス、催促や懇願ではなく返信を促すメッセージ。
+- **ロールプレイ**：Claude がリアルな顧客を演じ、終了後にフィードバックとフェーズごとの 0〜10 点の評価を返します。
+- **倫理を内蔵**：虚偽なし、操作なし、消費者保護法と個人情報保護法を遵守。
+
+### 評価
+
+- **`/skill-judge`**: 120/120 (グレード A+)
+
+### インストール
+
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 ```
 
 ---

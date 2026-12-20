@@ -44,6 +44,10 @@ npx skills add j4rk0r/claude-skills@milestone -y -g
 npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook -y -g
+```
+
 ## Skills
 
 | Skill | What it does |
@@ -56,6 +60,7 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 | **[lint-drupal-module](skills/lint-drupal-module/)** | Parallelized Drupal 11 lint review combining 4 sources — PHPStan level 5, PHPCS Drupal/DrupalPractice, `drupal-qa` agent (standards) and `drupal-security` agent (OWASP). Full or diff mode. Consolidates everything into a single actionable report with P0/P1/P2 actions. |
 | **[milestone](skills/milestone/)** | Persistent development tracker v2 with two-tier cache (memory snapshots + authoritative files). Classifies subtasks as `[simple]`/`[complex]`, requires plans before complex work. Token-efficient: 99% cheaper loads via memory, 3-Edit→Write rule, fresh session command. |
 | **[usage-tracker](skills/usage-tracker/)** | PostToolUse hook that logs every tool call into `~/.claude/usage.jsonl`. See exactly how much each user request costs — by project, session, day, and tool. |
+| **[sales-playbook](skills/sales-playbook/)** | Practical sales playbook (content in Spanish): advice for every step of the sale, call and WhatsApp scripts, objection handling, closing, negotiation without discounting, team coaching and role-plays where Claude plays the customer and scores you by phase. |
 
 ## skill-guard
 
@@ -608,6 +613,34 @@ Biggest blind spots:
 
 ```bash
 npx skills add j4rk0r/claude-skills@usage-tracker --yes --global
+```
+
+---
+
+## sales-playbook
+
+> **"It's too expensive." "Let me think about it." "Call me later." Most deals are not lost on price — they are lost on the answer that comes next.**
+
+sales-playbook is an end-to-end sales method you can apply on the spot, for B2C and consultative B2B. The skill content is written in Spanish (Spain).
+
+### What it does
+
+- **Advice** for any step: attract, first contact, discovery, pitch, objections, close, negotiation, follow-up, service and team leadership. Diagnoses the cause, not the symptom.
+- **Scripts** for calls, visits, WhatsApp and pitches, with [brackets] for the real data you must fill in.
+- **19 objections** with diagnosis and a model answer ("es caro", "me lo tengo que pensar", "llámame luego", "solo estoy mirando"...).
+- **Negotiation without discounting**: maximum margin set in advance, give vs. concede, a concession always comes with a condition.
+- **Follow-up**: reply within the hour, day 1-3-5-7 sequence, messages that activate instead of remind or beg.
+- **Role-plays**: Claude plays a realistic customer, then gives feedback and a 0-10 score per phase.
+- **Ethics built in**: nothing false, no manipulation, consumer and data protection law respected.
+
+### Evaluation
+
+- **`/skill-judge`**: 120/120 (Grade A+)
+
+### Install
+
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 ```
 
 ---

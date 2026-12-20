@@ -44,6 +44,10 @@ npx skills add j4rk0r/claude-skills@milestone -y -g
 npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook -y -g
+```
+
 ## 技能列表
 
 | 技能 | 功能 |
@@ -56,6 +60,7 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 | **[lint-drupal-module](../skills/lint-drupal-module/)** | Drupal 11 模块的并行化 lint review,结合 4 个来源 — PHPStan level 5、PHPCS Drupal/DrupalPractice、`drupal-qa` 代理(标准)和 `drupal-security` 代理(OWASP)。完整或 diff 模式。将所有内容整合到一份带 P0/P1/P2 行动的可操作报告中。 |
 | **[milestone](skills/milestone/)** | 跨对话持久化的开发追踪器。每个里程碑都是一个自包含的胶囊：目标、带状态的子任务、决策、代码引用和上下文日志。与 Plan mode 和所有规划技能集成。 |
 | **[usage-tracker](../skills/usage-tracker/)** | PostToolUse 钩子，将每次工具调用记录到 `~/.claude/usage.jsonl`。精确查看每个用户请求的消耗——按项目、会话、日期和工具分类。 |
+| **[sales-playbook](../skills/sales-playbook/)** | 实用销售手册（内容为西班牙语）：覆盖销售每个环节的建议、电话与 WhatsApp 话术、异议处理、成交、不降价的谈判、团队培训，以及由 Claude 扮演客户并按阶段打分的角色扮演。 |
 
 ## skill-guard
 
@@ -501,6 +506,34 @@ usage-tracker 解决了这个问题。一个 PostToolUse 钩子捕获每次工�
 
 ```bash
 npx skills add j4rk0r/claude-skills@usage-tracker --yes --global
+```
+
+---
+
+## sales-playbook
+
+> **“太贵了。”“我再考虑一下。”“晚点再打给我。”大多数订单不是丢在价格上，而是丢在接下来的那句回答上。**
+
+sales-playbook 是一套可以即时应用的端到端销售方法，适用于 B2C 和顾问式 B2B 销售。技能内容以西班牙语编写。
+
+### 功能
+
+- **建议**：覆盖每个环节——获客、首次接触、需求挖掘、产品论证、异议、成交、谈判、跟进、服务和团队管理。诊断原因，而不是症状。
+- **话术**：电话、拜访、WhatsApp 和推介，用 [方括号] 标出需要填写的真实数据。
+- **19 种异议**，附诊断和示范回答。
+- **不降价的谈判**：提前设定最大让步空间，区分“应要求让步”和“主动让步”，任何让步都附带条件。
+- **跟进**：一小时内回复，第 1-3-5-7 天的跟进节奏，用激发回复的消息代替提醒或恳求。
+- **角色扮演**：Claude 扮演真实的客户，结束后给出反馈并按阶段打 0-10 分。
+- **内置伦理**：不说假话，不操纵，遵守消费者保护和数据保护法规。
+
+### 评估
+
+- **`/skill-judge`**: 120/120（A+ 级）
+
+### 安装
+
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 ```
 
 ---

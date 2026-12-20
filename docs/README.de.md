@@ -44,6 +44,10 @@ npx skills add j4rk0r/claude-skills@milestone -y -g
 npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook -y -g
+```
+
 ## Skills
 
 | Skill | Beschreibung |
@@ -56,6 +60,7 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 | **[lint-drupal-module](../skills/lint-drupal-module/)** | Parallelisiertes Drupal 11 Lint-Review mit 4 Quellen — PHPStan level 5, PHPCS Drupal/DrupalPractice, `drupal-qa` Agent (Standards) und `drupal-security` Agent (OWASP). Vollstaendiger oder Diff-Modus. Konsolidiert alles in einem umsetzbaren Bericht mit P0/P1/P2 Aktionen. |
 | **[milestone](skills/milestone/)** | Persistenter Entwicklungs-Tracker, der uber Gesprache hinweg uberlebt. Jeder Meilenstein ist eine eigenstandige Kapsel: Ziel, Teilaufgaben mit Status, Entscheidungen, Code-Referenzen und ein Kontextprotokoll. Integriert sich mit Plan mode und allen Planungs-Skills. |
 | **[usage-tracker](../skills/usage-tracker/)** | PostToolUse-Hook der jeden Tool-Aufruf in `~/.claude/usage.jsonl` protokolliert. Sehen Sie genau, wie viel jede Benutzeranfrage kostet — nach Projekt, Sitzung, Tag und Tool. |
+| **[sales-playbook](../skills/sales-playbook/)** | Praktisches Verkaufshandbuch (Inhalt auf Spanisch): Ratschläge für jeden Verkaufsschritt, Telefon- und WhatsApp-Skripte, Einwandbehandlung, Abschluss, Verhandlung ohne Rabatt, Teamtraining und Rollenspiele, in denen Claude den Kunden spielt und Sie pro Phase bewertet. |
 
 ## skill-guard
 
@@ -505,6 +510,34 @@ Grösste blinde Flecken:
 
 ```bash
 npx skills add j4rk0r/claude-skills@usage-tracker --yes --global
+```
+
+---
+
+## sales-playbook
+
+> **„Zu teuer.“ „Ich muss darüber nachdenken.“ „Rufen Sie später an.“ Die meisten Abschlüsse scheitern nicht am Preis, sondern an der Antwort danach.**
+
+sales-playbook ist eine durchgängige Verkaufsmethode zum direkten Anwenden, für B2C und beratenden B2B-Vertrieb. Der Inhalt der Skill ist auf Spanisch verfasst.
+
+### Was sie macht
+
+- **Ratschläge** für jeden Schritt: Akquise, Erstkontakt, Bedarfsanalyse, Argumentation, Einwände, Abschluss, Verhandlung, Nachfassen, Service und Teamführung. Sie diagnostiziert die Ursache, nicht das Symptom.
+- **Skripte** für Anrufe, Besuche, WhatsApp und Pitches, mit [Klammern] für die echten Daten.
+- **19 Einwände** mit Diagnose und Musterantwort.
+- **Verhandeln ohne Rabatt**: maximaler Spielraum im Voraus festgelegt, nachgeben vs. zugestehen, jedes Zugeständnis nur gegen eine Bedingung.
+- **Nachfassen**: Antwort innerhalb einer Stunde, Sequenz an Tag 1-3-5-7, Nachrichten, die aktivieren statt erinnern oder betteln.
+- **Rollenspiele**: Claude spielt einen realistischen Kunden und gibt danach Feedback mit einer Note von 0 bis 10 pro Phase.
+- **Ethik eingebaut**: nichts Falsches, keine Manipulation, Verbraucher- und Datenschutzrecht werden eingehalten.
+
+### Bewertung
+
+- **`/skill-judge`**: 120/120 (Note A+)
+
+### Installation
+
+```bash
+npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 ```
 
 ---

@@ -1,0 +1,118 @@
+# Objeciones
+
+Principio general: una objeción es información, no un ataque. Conoce las diez más frecuentes de tu sector y ten las respuestas preparadas antes de salir a vender. Tras resolver una: «¿Todo claro hasta aquí? ¿Alguna otra duda? Entonces, los siguientes pasos son…».
+
+Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
+
+## Resumen
+
+| Objeción | Diagnóstico | Primera respuesta | Detalle |
+|---|---|---|---|
+| «Es caro» | Valor no entendido; falta confianza o pruebas; público mal atraído | Preguntar por qué / agradecer-conectar-preguntar | §1 |
+| «¿Me hace un descuento?» | Te está probando | «Lo que sí puedo hacer es…» (ceder con condición) | §2 |
+| «Me lo tengo que pensar» | Falta una razón o queda una duda | Averiguar la duda y conceder algo con condición | §3 |
+| «Solo tengo esta cantidad» | Límite real | Alternativa o facilidades; si no, dejarlo ir bien | §4 |
+| «Si compro más, ¿mejor precio?» | Negociación por volumen | Ajuste a cambio de una condición | §5 |
+| «Consúltalo con tu jefe y me dices» | Presión para rebajar | Mantener precio y añadir un extra | §6 |
+| «No me interesa» | Causa anterior: público, valor, conexión | No insistir; revisar la estrategia | §7 |
+| «Llámame más tarde» / «estoy ocupado» | Aplazamiento indefinido | Fecha y hora concretas con alternativa | §8 |
+| «Siempre cuelgo estas llamadas» | Rechazo al canal | Nombrarlo antes que él | §9 |
+| «Solo estoy mirando» | Defensa | Quitar presión y ofrecer ayuda | §10 |
+| «No me fío de los intermediarios» | Desconfianza | Reconocer + qué se evita y cómo | §11 |
+| «¿Por qué aquí si tengo opciones más cerca?» | Comparación | Respuesta personalizada, nunca genérica | §12 |
+| Dudas típicas del sector | Falta de confianza | Responderlas antes de que pregunte | §13 |
+| Filtro de dinero precipitado | Error del vendedor | Preguntar por la forma de pago con alternativa | §14 |
+| No contesta / te deja en visto | Mensajes poco activadores | Secuencia de seguimiento con mensajes que activan | §15 |
+| «Lo tengo que hablar con mi pareja» | A veces la provoca el vendedor | Dejar de hablar cuando el cliente ya ha decidido | §16 |
+| El cliente nombra la técnica | Te pone a prueba | Naturalidad, sin descolocarse | §17 |
+| Piden algo que no puedes dar | Riesgo de un «no» seco | «Lo que hacemos para ayudarle es…» | §18 |
+| «Ya tenemos proveedor» | Satisfecho a medias o inercia | Explorar qué no le resuelve el actual y proponer una prueba pequeña | §19 |
+
+## 1. «Es caro» / «el precio es muy alto»
+
+**Diagnóstico.** Casi siempre es un síntoma: no se atrajo al cliente adecuado, no ve pruebas, resultados ni confianza suficientes. El cliente piensa en precio; tú tienes que hablar de valor.
+
+**Respuesta corta (explorar primero):** «Antes de sacar conclusiones, ¿caro respecto a qué? ¿Qué le hace verlo así?».
+
+**Guion completo (agradecer, reformular, confirmar, preguntar):** «Gracias por decírmelo con claridad. Entiendo que lo ve alto porque busca algo que encaje con su presupuesto y le dé tranquilidad. ¿Es así? ¿Me permite una pregunta? ¿Qué parte de la propuesta le parece que no compensa lo que cuesta?».
+
+**B2B, agradecer-conectar-preguntar:** «Gracias por compartir su valoración del precio; me ayuda a entender qué necesitan. Imagino que buscan algo que dé tranquilidad y encaje con lo planificado en su área. ¿Por qué perciben que el precio es elevado?».
+
+**Después, los tres niveles:**
+- Comprensión: «¿Le ha quedado claro que somos los únicos que [diferencial]?».
+- Confianza: «¿Hay algo de la propuesta que le genere dudas? ¿Qué le haría sentirse más seguro?» (confianza en la marca, en el producto o en ti).
+- Presupuesto: «¿Cómo encaja este importe con lo que tenían previsto?».
+
+**B2C, cuatro salidas sin tocar el precio de entrada:**
+1. Venta combinada: «Si lo combina con [complemento], el conjunto le sale mejor».
+2. Pago en una vez: «Si lo abona de una vez, le incluyo [ventaja]».
+3. Condición de tiempo: «Si lo cerramos ahora, nos encargamos nosotros del transporte» (algo que ya está en tus costes).
+4. Garantía: «Pruébelo; si no cumple lo que le he dicho, le devolvemos el importe [según las condiciones reales]».
+
+**Respuestas que no funcionan:** «¿Con quién nos compara?», «Somos caros porque somos buenos», listar certificaciones sin conectarlas con su caso, rebajar enseguida, ponerse a la defensiva o despreciar a la competencia. Y bajar el precio sin que nadie lo haya pedido.
+
+## 2. «¿Me hace un descuento?» (por mensaje o en persona)
+**Diagnóstico.** Lo fácil es bajar el precio o decir «no se puede». Las dos cosas debilitan.
+**Respuesta (ceder: el cliente pide; das algo que no es precio y está dentro de tu coste, con condición):** «Lo que sí puedo hacer para ayudarle es incluirle el envío y la instalación, y que lo pague en dos plazos. La única condición es dejar la reserva hecha hoy».
+
+## 3. «Me lo tengo que pensar»
+**Primero, averiguar la duda:** «Claro. Para ayudarle a pensarlo, ¿qué es lo que le hace dudar: el importe, el plazo o algo del producto?».
+**Después, conceder (te adelantas sin que lo pida):** «Para ponérselo más fácil, le incluyo [extra real]. Solo le pido que lo dejemos reservado hoy con la señal».
+Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
+
+## 4. «Solo tengo esta cantidad»
+**Respuesta:** una alternativa que encaje en lo que sí puede pagar (otra gama, menos unidades, por fases) o facilidades de pago. Si no acepta ninguna, se le deja ir con amabilidad y se programa un recontacto: se puede perder la venta sin perder al cliente.
+
+## 5. «Si compro más, ¿mejor precio?»
+**Respuesta:** «Por volumen, claro que puedo ajustar algo más. Para que sea posible, necesitaría [pedido mínimo / pago adelantado / compromiso anual]». Si yo te ayudo, tú me ayudas.
+
+## 6. «Te compro varias unidades, pero a [precio mucho menor]. Consúltalo con tu jefe y mañana me dices»
+**Diagnóstico.** Decir «lo consulto» le confirma que es posible.
+**Respuesta:** «El precio se mantiene, pero además vamos a hacer algo que le va a interesar: [formación a su equipo / facilidades de pago / mantenimiento incluido]». Si al final hay que mover algo, que sea poco, tarde y a cambio de algo, nunca la cifra que pide. Tu margen máximo de negociación, preparado de antemano (ver `negociacion-y-precio.md`).
+
+## 7. «No me interesa»
+**Diagnóstico.** No busques una frase mágica: la causa suele estar antes (a quién se contacta, con qué mensaje, qué valor se comunica).
+**Respuesta:** respetarlo, dejar una puerta abierta («Si en algún momento [situación], aquí estoy») y revisar la estrategia. Dedicar el tiempo a quien sí tiene interés.
+
+## 8. «Llámame más tarde» / «ahora no puedo»
+**Diagnóstico.** Aceptar «llámame a las cinco» una y otra vez, pidiendo perdón, no lleva a ninguna parte.
+**Respuesta:** sin disculpas; agradecer, ofrecer la reunión sin riesgo y proponer día y hora: «Le propongo mañana a las 10; si no, ¿mejor a las 12?». Y callar. Si lo lleva un compañero sin éxito, puede retomarlo el responsable (guion en `prospeccion-y-apertura.md` §5).
+
+## 9. «Siempre cuelgo estas llamadas»
+**Respuesta:** nombrarlo antes que el cliente y pedir un minuto o que lo pase con quien decide: «Sé que recibe muchas llamadas como esta y que lo normal es colgar. Por eso le pido solo un minuto; si no le encaja, no le vuelvo a llamar».
+
+## 10. «Solo estoy mirando»
+**Respuesta:** «Perfecto, mire con calma. No se trata de comprar hoy: si le ayudo a comparar, se lleva una buena decisión o, como mínimo, buena información». Si se va: «Ya que ha venido, pruébelo un momento antes de irse. Le acompaño». Si no compra, que se lleve una buena impresión y un motivo para volver.
+
+## 11. «No me fío de los intermediarios» (desconfianza)
+**Respuesta:** reconocerla («Lo entiendo, y es normal después de algunas experiencias»), y responder con lo que se le evita y cómo: «Lo que queremos evitarle es [problema]. Para eso hacemos [proceso concreto y verificable]».
+
+## 12. «¿Por qué aquí si tengo opciones más cerca?»
+**Mala respuesta:** la misma lista genérica que da cualquiera.
+**Buena respuesta:** personalizada a lo que contó (familia, negocio, objetivo), con datos reales de su caso, un reencuadre y una fecha: «Quedemos el [día] para cerrar los detalles; esta oportunidad tiene sentido ahora por [razón real]».
+
+## 13. Dudas típicas del sector
+**Respuesta:** contestarlas antes de que pregunte y vender lo real con su proyección, sin exagerar: estado de la documentación, plazos, servicios, garantías.
+
+## 14. El dinero de la entrada
+**Diagnóstico.** Preguntar de golpe «¿tiene el dinero?» espanta.
+**Respuesta:** primero generar interés; después: «¿Cómo prefiere organizar la entrada: financiarla o fraccionarla?».
+
+## 15. No contesta / te deja en visto
+**Diagnóstico.** Suponer que no quiere comprar es el peor error; suele fallar el mensaje.
+**Respuesta:** secuencia de seguimiento con mensajes que den una razón para contestar (ver `whatsapp-y-seguimiento.md`).
+
+## 16. «Lo tengo que hablar con mi pareja»
+**Diagnóstico.** A veces es real (y hay que facilitar esa conversación: un resumen, una visita conjunta). Otras la provoca el vendedor que siguió hablando cuando el cliente ya había decidido.
+**Respuesta:** si es real, ofrecer una cita con ambos con fecha. Para prevenirla, cuando el cliente decide, se pasa a tramitar la compra.
+
+## 17. El cliente nombra la técnica
+«Esto es una técnica de venta, ¿no?». No descolocarse: «Puede ser, pero lo importante es si le encaja. Pruébelo y juzgue usted».
+
+## 18. Cuando no puedes dar lo que pide
+**Evitar:** «no», «no lo sé», «no puedo», «no es mi departamento», «son las normas».
+**Fórmula:** «Cuando un cliente nos pide algo así, lo que hacemos para ayudarle es…» + alternativa.
+
+## 19. «Ya tenemos proveedor»
+**Diagnóstico.** Rara vez es un «no»: es inercia. Cambiar de proveedor tiene un coste (tiempo, riesgo, explicarlo dentro) y nadie lo asume por una diferencia pequeña.
+**Respuesta:** no atacar al proveedor actual. Preguntar: «Tiene sentido. Si pudiera mejorar una sola cosa de lo que tiene ahora, ¿cuál sería?». Con lo que diga, proponer una prueba acotada que no le obligue a cambiar nada («un pedido de prueba», «un mes en un solo departamento») y una fecha para revisar el resultado. Si no hay nada que mejorar, fecha de recontacto y puerta abierta: los proveedores fallan, y el primero al que se llama es el que se acordó de ellos.
