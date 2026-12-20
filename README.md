@@ -48,6 +48,10 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling -y -g
+```
+
 ## Skills
 
 | Skill | What it does |
@@ -61,6 +65,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 | **[milestone](skills/milestone/)** | Persistent development tracker v2 with two-tier cache (memory snapshots + authoritative files). Classifies subtasks as `[simple]`/`[complex]`, requires plans before complex work. Token-efficient: 99% cheaper loads via memory, 3-Edit→Write rule, fresh session command. |
 | **[usage-tracker](skills/usage-tracker/)** | PostToolUse hook that logs every tool call into `~/.claude/usage.jsonl`. See exactly how much each user request costs — by project, session, day, and tool. |
 | **[sales-playbook](skills/sales-playbook/)** | Practical sales playbook (content in Spanish): advice for every step of the sale, call and WhatsApp scripts, objection handling, closing, negotiation without discounting, team coaching and role-plays where Claude plays the customer and scores you by phase. |
+| **[cold-calling](skills/cold-calling/)** | Evidence-based cold calling for B2B services (content in Spanish): who to contact by verifiable signals, cold call and cold email openers around one checkable observation, discovery meetings, paid pilots useful even if the client stops, lead magnets and pipeline metrics. |
 
 ## skill-guard
 
@@ -641,6 +646,34 @@ sales-playbook is an end-to-end sales method you can apply on the spot, for B2C 
 
 ```bash
 npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
+```
+
+---
+
+## cold-calling
+
+> **Most cold calls and cold emails fail before the first word: they go to companies that had no reason to talk, and open with a line that would work for anyone.**
+
+cold-calling is an evidence-based method for consultative B2B services (agencies, consultancies, software development, professional services): who to contact, how to open, how to diagnose, what to propose first and how to measure. The skill content is written in Spanish (Spain). Complements sales-playbook, which covers objections, closing and follow-up sequences.
+
+### What it does
+
+- **Who to contact**: signal ladder (expressed demand > proven pain > unrecognised risk > hold), buyer awareness vs. market sophistication, three budget states.
+- **First contact**: four notes before writing, the first 30 seconds of a cold call, gatekeeper, voicemail, cold email and LinkedIn, all built on one checkable observation and an easy next step.
+- **Discovery meetings**: why now, one recent case end to end, what must not break, how they buy, what lets them decide.
+- **"Too expensive" in B2B**: no budget, different scope, value not yet visible or a formal approval step, each with its own answer.
+- **Offer and proof**: a paid first phase useful even if the client stops; prototype → technical document → build; case studies only with permission.
+- **Acquisition and metrics**: capture vs. create demand, lead magnets, one variable at a time; pipeline stages from opportunity with evidence to paid, plus cost and hours.
+- **Ethics built in**: nothing invented, no fear or fake familiarity, drafts only and no bulk automated sending.
+
+### Evaluation
+
+- **`/skill-judge`**: 120/120 (Grade A+)
+
+### Install
+
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling --yes --global
 ```
 
 ---

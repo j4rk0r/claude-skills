@@ -48,6 +48,10 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling -y -g
+```
+
 ## Skills
 
 | Skill | O que faz |
@@ -61,6 +65,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 | **[milestone](skills/milestone/)** | Tracker de desenvolvimento persistente que sobrevive entre conversas. Cada marco e uma capsula autocontida: objetivo, subtarefas com status, decisoes, referencias de codigo e log de contexto. Integra-se com Plan mode e todas as skills de planejamento. |
 | **[usage-tracker](../skills/usage-tracker/)** | Hook PostToolUse que registra cada chamada de ferramenta em `~/.claude/usage.jsonl`. Veja exatamente quanto custa cada solicitação do usuário — por projeto, sessão, dia e ferramenta. |
 | **[sales-playbook](../skills/sales-playbook/)** | Manual prático de vendas (conteúdo em espanhol): conselhos para cada etapa da venda, roteiros de chamada e WhatsApp, tratamento de objeções, fechamento, negociação sem desconto, formação de equipes e role-plays em que Claude faz o papel do cliente e dá nota por fase. |
+| **[cold-calling](../skills/cold-calling/)** | Prospecção a frio B2B baseada em evidências (conteúdo em espanhol): quem contatar por sinais verificáveis, ligações e e-mails a frio em torno de uma observação comprovável, reuniões de diagnóstico, primeiras fases pagas úteis mesmo que o cliente não continue, lead magnets e métricas do pipeline. |
 
 ## skill-guard
 
@@ -534,6 +539,34 @@ sales-playbook é um método de vendas de ponta a ponta para aplicar na hora, em
 
 ```bash
 npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
+```
+
+---
+
+## cold-calling
+
+> **A maioria das ligações e e-mails a frio falha antes da primeira palavra: vão para empresas sem motivo para conversar e começam com uma frase que serviria para qualquer uma.**
+
+cold-calling é um método baseado em evidências para serviços B2B consultivos (agências, consultorias, desenvolvimento de software, serviços profissionais): quem contatar, como abrir, como diagnosticar, o que propor primeiro e como medir. O conteúdo da skill está escrito em espanhol. Complementa a sales-playbook, que cobre objeções, fechamento e sequências de follow-up.
+
+### O que faz
+
+- **Quem contatar**: escada de sinais (demanda expressa > dor comprovada > risco não reconhecido > reserva), nível de consciência versus sofisticação do mercado, três estados de orçamento.
+- **Primeiro contato**: quatro notas antes de escrever, os primeiros 30 segundos da ligação, recepção, caixa postal, e-mail e LinkedIn, sempre com uma observação comprovável e um próximo passo fácil.
+- **Reuniões de diagnóstico**: por que agora, um caso recente do início ao fim, o que não pode quebrar, como compram, o que permite decidir.
+- **"Está caro" no B2B**: sem orçamento, outro escopo, valor ainda não visível ou etapa formal de aprovação, cada um com sua resposta.
+- **Oferta e prova**: uma primeira fase paga útil mesmo que o cliente não continue; protótipo → documento técnico → desenvolvimento; casos apenas com permissão.
+- **Captação e métricas**: capturar versus criar demanda, lead magnets, uma variável por vez; etapas do pipeline da oportunidade com evidência até o recebimento, mais custo e horas.
+- **Ética incorporada**: nada inventado, sem medo nem falsa familiaridade, apenas rascunhos e nenhum envio em massa automatizado.
+
+### Avaliacao
+
+- **`/skill-judge`**: 120/120 (Grau A+)
+
+### Instalar
+
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling --yes --global
 ```
 
 ---

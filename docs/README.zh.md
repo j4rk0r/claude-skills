@@ -48,6 +48,10 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling -y -g
+```
+
 ## 技能列表
 
 | 技能 | 功能 |
@@ -61,6 +65,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 | **[milestone](skills/milestone/)** | 跨对话持久化的开发追踪器。每个里程碑都是一个自包含的胶囊：目标、带状态的子任务、决策、代码引用和上下文日志。与 Plan mode 和所有规划技能集成。 |
 | **[usage-tracker](../skills/usage-tracker/)** | PostToolUse 钩子，将每次工具调用记录到 `~/.claude/usage.jsonl`。精确查看每个用户请求的消耗——按项目、会话、日期和工具分类。 |
 | **[sales-playbook](../skills/sales-playbook/)** | 实用销售手册（内容为西班牙语）：覆盖销售每个环节的建议、电话与 WhatsApp 话术、异议处理、成交、不降价的谈判、团队培训，以及由 Claude 扮演客户并按阶段打分的角色扮演。 |
+| **[cold-calling](../skills/cold-calling/)** | 基于证据的 B2B 陌生开发（内容为西班牙语）：依据可核实的信号决定联系谁，围绕一个可验证的观察写陌生电话和陌生邮件开场，诊断会议，即使客户不继续也有用的付费首阶段，引流资源和销售管道指标。 |
 
 ## skill-guard
 
@@ -534,6 +539,34 @@ sales-playbook 是一套可以即时应用的端到端销售方法，适用于 B
 
 ```bash
 npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
+```
+
+---
+
+## cold-calling
+
+> **大多数陌生电话和陌生邮件在第一句话之前就已经失败：它们打给了没有理由交谈的公司，开场白换成任何公司都适用。**
+
+cold-calling 是一套面向顾问式 B2B 服务（代理机构、咨询公司、软件开发、专业服务）的基于证据的方法：联系谁、如何开场、如何诊断、先提什么方案以及如何衡量。技能内容以西班牙语编写。它与 sales-playbook 互补，后者覆盖异议处理、成交和跟进节奏。
+
+### 功能
+
+- **联系谁**：信号阶梯（明确需求 > 已证实的痛点 > 未被意识到的风险 > 储备），买家认知程度与市场成熟度，预算的三种状态。
+- **首次接触**：动笔前的四条笔记、陌生电话的前 30 秒、前台、语音留言、陌生邮件和 LinkedIn，始终基于一个可验证的观察和一个容易的下一步。
+- **诊断会议**：为什么是现在、一个最近案例的完整经过、什么不能被破坏、他们如何采购、什么能让他们做决定。
+- **B2B 中的“太贵了”**：没有预算、范围不同、价值尚未显现或正式审批环节，各有不同的回应。
+- **方案与证明**：即使客户不继续也有用的付费首阶段；原型 → 技术文档 → 开发；案例必须获得许可。
+- **获客与指标**：承接需求与创造需求、引流资源、一次只改一个变量；从有证据的机会到回款的管道阶段，加上成本和工时。
+- **内置伦理**：不编造，不制造恐惧，不假装熟络，只提供草稿，不做自动化群发。
+
+### 评估
+
+- **`/skill-judge`**: 120/120（A+ 级）
+
+### 安装
+
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling --yes --global
 ```
 
 ---

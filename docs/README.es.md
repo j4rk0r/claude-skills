@@ -48,6 +48,10 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling -y -g
+```
+
 ## Skills
 
 | Skill | Que hace |
@@ -61,6 +65,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 | **[milestone](skills/milestone/)** | Tracker de desarrollo persistente v2 con cache de dos niveles (snapshots en memoria + archivos autoritativos). Clasifica subtareas como `[simple]`/`[complex]`, requiere planes antes de trabajo complejo. Eficiente en tokens: cargas 99% mas baratas, regla 3-Edit→Write. |
 | **[usage-tracker](../skills/usage-tracker/)** | Hook PostToolUse que registra cada herramienta en `~/.claude/usage.jsonl`. Ve exactamente cuánto cuesta cada petición del usuario — por proyecto, sesión, día y herramienta. |
 | **[sales-playbook](../skills/sales-playbook/)** | Manual práctico de ventas: consejos para cada paso de la venta, guiones de llamada y de WhatsApp, respuesta a objeciones, cierre, negociación sin rebajar, formación de equipos y role-plays en los que Claude hace de cliente y te puntúa por fases. |
+| **[cold-calling](../skills/cold-calling/)** | Contacto en frío B2B basado en evidencia: a quién contactar según señales verificables, llamadas y correos en frío con una observación comprobable, reuniones de diagnóstico, primeros tramos pagados útiles aunque el cliente no siga, lead magnets y métricas del pipeline. |
 
 ## skill-guard
 
@@ -587,6 +592,34 @@ sales-playbook es un método de venta de principio a fin para aplicarlo en el mo
 
 ```bash
 npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
+```
+
+---
+
+## cold-calling
+
+> **La mayoría de las llamadas y correos en frío fallan antes de la primera palabra: van a empresas que no tenían motivo para hablar y empiezan con una frase que serviría para cualquiera.**
+
+cold-calling es un método basado en evidencia para servicios B2B consultivos (agencias, consultoras, desarrollo de software, servicios profesionales): a quién contactar, cómo abrir, cómo diagnosticar, qué proponer primero y cómo medir. Complementa a sales-playbook, que cubre objeciones, cierre y secuencias de seguimiento.
+
+### Qué hace
+
+- **A quién contactar**: escala de señales (demanda expresa > dolor probado > riesgo no reconocido > reserva), nivel de consciencia frente a sofisticación del mercado, tres estados del presupuesto.
+- **Primer contacto**: cuatro notas antes de escribir, los primeros 30 segundos de la llamada, recepción, buzón de voz, correo y LinkedIn, siempre con una observación comprobable y un paso fácil.
+- **Reuniones de diagnóstico**: por qué ahora, un caso reciente de principio a fin, qué no se puede romper, cómo compran, qué permite decidir.
+- **«Es caro» en B2B**: sin presupuesto, otro alcance, valor aún no visible o paso formal de aprobación, cada uno con su respuesta.
+- **Oferta y prueba**: un primer tramo pagado útil aunque el cliente no siga; prototipo → documento técnico → programación; casos solo con permiso.
+- **Captación y métricas**: captar frente a crear demanda, lead magnets, una variable cada vez; etapas del pipeline desde la oportunidad con evidencia hasta el cobro, más coste y horas.
+- **Ética incorporada**: nada inventado, sin miedo ni familiaridad fingida, solo borradores y ningún envío masivo automatizado.
+
+### Evaluacion
+
+- **`/skill-judge`**: 120/120 (Grado A+)
+
+### Instalar
+
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling --yes --global
 ```
 
 ---

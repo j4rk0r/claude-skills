@@ -48,6 +48,10 @@ npx skills add j4rk0r/claude-skills@usage-tracker -y -g
 npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 ```
 
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling -y -g
+```
+
 ## Skills
 
 | Skill | Description |
@@ -61,6 +65,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook -y -g
 | **[milestone](skills/milestone/)** | Tracker de developpement persistant v2 avec cache a deux niveaux (snapshots memoire + fichiers autoritatifs). Classe les sous-taches en `[simple]`/`[complex]`, exige un plan avant le travail complexe. Efficace en tokens : charges 99% moins couteuses, regle 3-Edit→Write. |
 | **[usage-tracker](../skills/usage-tracker/)** | Hook PostToolUse qui enregistre chaque appel d'outil dans `~/.claude/usage.jsonl`. Voyez exactement combien coûte chaque requête utilisateur — par projet, session, jour et outil. |
 | **[sales-playbook](../skills/sales-playbook/)** | Manuel de vente pratique (contenu en espagnol) : conseils pour chaque étape de la vente, scripts d'appel et WhatsApp, traitement des objections, closing, négociation sans remise, formation d'équipe et jeux de rôle où Claude joue le client et vous note par phase. |
+| **[cold-calling](../skills/cold-calling/)** | Prospection à froid B2B fondée sur des preuves (contenu en espagnol) : qui contacter selon des signaux vérifiables, appels et e-mails à froid autour d'une observation vérifiable, réunions de découverte, premières phases payantes utiles même si le client s'arrête, lead magnets et indicateurs du pipeline. |
 
 ## skill-guard
 
@@ -521,6 +526,34 @@ sales-playbook est une méthode de vente de bout en bout, applicable sur le mome
 
 ```bash
 npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
+```
+
+---
+
+## cold-calling
+
+> **La plupart des appels et e-mails à froid échouent avant le premier mot : ils visent des entreprises qui n'avaient aucune raison de parler et commencent par une phrase qui conviendrait à n'importe qui.**
+
+cold-calling est une méthode fondée sur des preuves pour les services B2B de conseil (agences, cabinets de conseil, développement logiciel, services professionnels) : qui contacter, comment ouvrir, comment diagnostiquer, quoi proposer en premier et comment mesurer. Le contenu de la skill est rédigé en espagnol. Elle complète sales-playbook, qui couvre les objections, le closing et les séquences de suivi.
+
+### Ce qu'elle fait
+
+- **Qui contacter** : échelle de signaux (demande exprimée > douleur prouvée > risque non reconnu > réserve), niveau de conscience face à la sophistication du marché, trois états du budget.
+- **Premier contact** : quatre notes avant d'écrire, les 30 premières secondes de l'appel, standard, messagerie vocale, e-mail et LinkedIn, toujours avec une observation vérifiable et une étape facile.
+- **Réunions de découverte** : pourquoi maintenant, un cas récent de bout en bout, ce qui ne doit pas casser, comment ils achètent, ce qui permet de décider.
+- **« C'est trop cher » en B2B** : pas de budget, autre périmètre, valeur pas encore visible ou étape formelle d'approbation, chacun avec sa réponse.
+- **Offre et preuve** : une première phase payante utile même si le client s'arrête ; prototype → document technique → développement ; cas clients uniquement avec autorisation.
+- **Acquisition et indicateurs** : capter ou créer la demande, lead magnets, une variable à la fois ; étapes du pipeline de l'opportunité avec preuve jusqu'à l'encaissement, plus coûts et heures.
+- **Éthique intégrée** : rien d'inventé, ni peur ni fausse familiarité, uniquement des brouillons et aucun envoi massif automatisé.
+
+### Evaluation
+
+- **`/skill-judge`** : 120/120 (Grade A+)
+
+### Installation
+
+```bash
+npx skills add j4rk0r/claude-skills@cold-calling --yes --global
 ```
 
 ---
