@@ -65,7 +65,7 @@ Primero: «Antes de nada, ¿caro respecto a qué? ¿Qué le hace verlo así?». 
 - **Nunca «lo consulto con mi jefe y le digo»** ante una rebaja: le confirma que el precio se mueve y fija su cifra como punto de partida. Se mantiene el precio y se ofrece un extra.
 - **Nunca la cifra exacta que pide el cliente.** Darla valida su ancla y le enseña que la próxima vez debe pedir más. Si al final hay que mover algo: poco, tarde y a cambio de algo (volumen, pago adelantado, compromiso).
 - **Nunca rebajar sin que lo pidan** ni conceder sin condición: el cliente aprende que presionar funciona y el margen regalado no vuelve.
-- **Nunca el precio suelto por mensaje antes del valor.** Se convierte en el único dato comparable y el cliente desaparece. Si insiste, se da (un rango o el precio desde) acompañado de una pregunta sobre su caso; esquivarlo parece esconder algo.
+- **Nunca el precio suelto por mensaje antes del valor.** Se convierte en el único dato comparable y el cliente desaparece. Si insiste, se da en cuatro piezas: un rango o el precio desde, la oportunidad del momento y la urgencia solo si son reales, y una pregunta sobre su caso; esquivarlo parece esconder algo.
 - **Nunca «¿pudo revisar la propuesta?» ni «quedo atento a su decisión».** Se contestan con un sí o se ignoran sin coste, y suenan a súplica.
 - **Nunca disculparse al abrir una llamada** («perdone que le moleste»): el cliente aplaza a quien se disculpa. Se agradece en lugar de pedir perdón.
 - **Nunca preguntar por el dinero de golpe** («¿tiene el presupuesto, sí o no?») antes de generar interés: espanta a clientes que sí podían comprar. Después, forma de pago con alternativa.

@@ -54,3 +54,20 @@ Lanzar una propuesta sin saber si el otro está interesado o en qué condiciones
 
 ## 12. Antipatrón
 Recitar el catálogo sin saber qué conoce ni qué busca el cliente: mucho esfuerzo, poco resultado.
+
+## 13. Pregunta proyectiva para abrir
+Hace que el cliente se imagine con el resultado y cuente qué le importa: «Si esto le funcionara, ¿qué sería lo primero que cambiaría en su negocio?» / «¿Qué haría con el tiempo que le ahorra?».
+
+## 14. Justificar las preguntas y pedir detalle
+- Explicar por qué se pregunta: «Cuanto más me cuente, mejor le puedo ayudar».
+- Palabras que invitan a extenderse: «detálleme», «cuénteme todo aquello que», «¿qué más?».
+- Una pregunta de uso suele justificar la gama superior: «¿Cuántas horas al día lo va a usar?». Si la respuesta lo pide, se recomienda con su motivo.
+
+## 15. Señales de interés
+Pregunta, objeta o replica: está interesado. El silencio y el «ya, ya» son lo preocupante. Una objeción es una señal de compra, no un cierre.
+
+## 16. Atender a todos los acompañantes
+Cuando el cliente viene acompañado, averiguar quién compra, quién lo va a usar, quién influye y quién decide, y hablar con todos. Si quien decide no está, proponer en el momento una videollamada corta con esa persona en lugar de «que se lo piense».
+
+## 17. Consultor, asesor, vendedor
+El orden importa: primero entender (consultor), después recomendar (asesor) y solo entonces cerrar (vendedor). Saltarse los dos primeros pasos convierte cualquier recomendación en presión.

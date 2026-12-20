@@ -25,6 +25,8 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «¿Hay algo más que deba saber?»
 - «¿Hasta qué punto encaja esto con lo que tenía en mente?»
 - B2B: «¿Quién más participa en esta decisión y qué le preocupa a cada uno?»
+- «Si esto le funcionara, ¿qué sería lo primero que cambiaría?»
+- «Detálleme todo aquello que le importe: cuanto más me cuente, mejor le ayudo.»
 
 ## Argumentación
 - «Por lo que me cuenta, este es el que le encaja. Tres cosas le van a convenir. La primera…»
@@ -34,6 +36,7 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «Quien está en una situación parecida a la suya suele elegir esta opción por [razón].»
 - «No es [producto], es [lo que de verdad consigue].»
 - B2B: «Con esto, el tiempo de [proceso] baja de [valor actual] a [valor esperado], según [caso o prueba real].»
+- «Hay tres razones por las que le encaja. Primero… Segundo… Tercero…»
 
 ## Objeciones
 - «Antes de sacar conclusiones, ¿caro respecto a qué?»
@@ -41,6 +44,10 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «Claro, piénselo. Para ayudarle, ¿qué es lo que le hace dudar: el importe, el plazo o el producto?»
 - «Lo entiendo; es normal desconfiar. Precisamente por eso hacemos [garantía o proceso].»
 - «Cuando un cliente nos pide algo así, lo que hacemos para ayudarle es…»
+- «Va desde [importe] hasta [importe], según lo que necesite. Para darle el exacto, ¿para cuántas personas sería?»
+- «Es una buena opción, hace bien en compararla. Para su caso, mire tres cosas…»
+- «Se puede perder una venta, pero no quiero perder al cliente. ¿Qué no hicimos lo bastante bien?»
+- «Por supuesto se la envío. Para mandarle lo que le sirva, ¿me permite un par de preguntas?»
 
 ## Precio y negociación
 - «El conjunto son [importe], con todo lo que hemos visto incluido.»
@@ -55,6 +62,7 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «Buena elección. Se lo preparo ahora mismo.»
 - «Siguiente paso: nos vemos mañana a las 10 y lo dejamos acordado. Serán 15 minutos.»
 - «La única condición es dejar la reserva hecha hoy.»
+- «Le saco el modelo para que se lo pruebe.»
 
 ## Seguimiento y WhatsApp
 - «Hola, [nombre]. Le resumo lo que hablamos: [1 línea]. ¿Le encaja que lo dejemos en marcha esta semana?»
@@ -62,6 +70,9 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «Ha quedado libre [fecha o unidad] que me pidió. ¿Se la reservo?»
 - «Si ahora no es el momento, dígamelo sin problema y le escribo en [mes].»
 - «Según lo acordado, nos vemos el [día] a las [hora] en [lugar].»
+- «En la propuesta incluimos los tres puntos que quería mejorar: [1], [2] y [3]. ¿Por cuál empezamos?»
+- «Si antes del [día] no tengo noticias suyas, lo doy por cerrado y no le insisto más. ¿Le parece justo?»
+- Audio: «Le resumo. Primero… Segundo… Tercero… ¿Me lo confirma?»
 
 ## Servicio y clientes difíciles
 - «[Nombre], siento mucho lo que ha pasado. Quiero que se vaya satisfecho. Déjeme ver cómo lo resolvemos.»

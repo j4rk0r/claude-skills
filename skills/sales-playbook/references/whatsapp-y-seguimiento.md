@@ -55,3 +55,24 @@ Si quien lleva el contacto no consigue la cita, la retoma su responsable con otr
 
 ## 10. Confirmar por escrito lo acordado
 Tras una llamada, confirmar al momento: «Según lo acordado, nos vemos el [día] a las [hora] en [lugar]».
+
+## 11. Horario y contactos del fin de semana
+- Si el seguimiento salió por la mañana, el siguiente por la tarde: cambiar la franja cambia quién lo ve.
+- Los contactos que llegan el fin de semana se contestan en cuanto se pueda; el lunes por la mañana ya compiten con otros.
+
+## 12. Mensajes que activan con prioridades
+- «En la propuesta incluimos los tres puntos que quería mejorar: [1], [2] y [3]. ¿Por cuál empezamos?»
+- «¿Qué se acerca más a lo que busca y qué le genera dudas?»
+- A evitar: «Perdone que insista, ¿ha podido mirarlo? Quedo a la espera, por favor». Suplica y no da razón para contestar.
+- La conversación no se queda con un mensaje del cliente sin respuesta, y cada mensaje propio termina en pregunta.
+
+## 13. Audios con estructura
+El audio resume y ordena; no sirve para enamorar. Tres puntos y confirmación: «Le resumo. Primero, [punto]. Segundo, [punto]. Tercero, [punto]. ¿Me lo confirma?». Corto y con un saludo por su nombre.
+
+## 14. Registro, emojis y canal
+- Espejo del cliente: si escribe formal, formal; si usa emojis, alguno.
+- Un texto seco y sin ningún emoji puede leerse como enfado en un cliente que los usa.
+- Subir de canal poco a poco: texto, después audio, después llamada. «Lo mejor es que lo hablemos dos minutos; ¿le llamo ahora o a las [hora]?». Si prefiere seguir por chat, se respeta.
+
+## 15. Informar o conectar
+Quien copia y pega la ficha informa; quien responde a lo que dijo el cliente conecta. Con muchos contactos a la vez, tener respuestas tipo, pero variadas y con un detalle personal en cada una.

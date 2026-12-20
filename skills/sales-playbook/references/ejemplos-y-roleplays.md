@@ -115,6 +115,10 @@ Claude hace de cliente; el usuario vende. Al final, feedback por fases (apertura
 | Grupo de compra B2B | Personas, después finanzas, después dirección | Adaptar el argumento al interés de cada uno |
 | Seguros, «me lo tengo que pensar» | Le gusta, pero aplaza | Descubrir la duda real y acordar fecha |
 | Servicio B2B por suscripción | «Ya tenemos proveedor» | Explorar qué no les resuelve el actual y conseguir una prueba |
+| WhatsApp, «¿cuánto cuesta?» | Pregunta el precio sin decir nada más | Responder con las cuatro piezas y terminar en una pregunta que le haga contar algo |
+| «Lo estoy comparando con otra marca» | Duda entre dos opciones | Reconocer la otra opción y diferenciar con tres razones de su caso, sin atacar |
+| Audio, «ya me animaré» | Aplaza con buenas palabras | Nombrar el aplazamiento con tacto y cerrar con fecha y salida fácil |
+| «Mándeme información» | Quiere colgar con educación | Pedir permiso para dos preguntas y enviar solo lo suyo con fecha para comentarlo |
 
 ### Cómo puntuar
 - **Apertura:** seguridad, presentación clara, sin disculpas, camino anunciado.

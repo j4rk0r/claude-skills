@@ -22,7 +22,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 | 2. Primer contacto | En persona, por teléfono, a referidos y para conseguir cita; cómo desactivar el «solo estoy mirando» |
 | 3. Descubrir | Dos preguntas antes de argumentar, tres niveles de pregunta (comprensión, confianza, presupuesto), intereses frente a posiciones, mapa del grupo de compra B2B |
 | 4. Argumentar | Característica-beneficio-ventaja, diferencial verdadero, riesgo-esfuerzo-resultado, reencuadre, pruebas, B2B en indicadores |
-| 5. Objeciones | 19 objeciones con diagnóstico y respuesta modelo |
+| 5. Objeciones | 26 objeciones con diagnóstico y respuesta modelo |
 | 6. Cierre | Resumen, dos comprobaciones, cierre por alternativa, urgencia solo si es real, dejar de vender cuando ya ha decidido |
 | 7. Negociar | Margen máximo de negociación fijado de antemano, ceder frente a conceder, nunca rebajar de entrada |
 | 8. Seguimiento | Responder en la primera hora, secuencia de los días 1-3-5-7, mensajes que activan en lugar de recordar o suplicar |

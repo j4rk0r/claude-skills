@@ -22,7 +22,7 @@ npx skills add j4rk0r/claude-skills@sales-playbook --yes --global
 | 2. First contact | In person, phone, referral and appointment calls, "just looking" defused |
 | 3. Discovery | Two questions before pitching, three question levels (understanding, trust, budget), interests over positions, B2B buying-group map |
 | 4. Pitch | Feature-benefit-advantage, a true differentiator, risk-effort-outcome angles, reframing, evidence, B2B in KPIs |
-| 5. Objections | 19 objections with diagnosis and a model answer |
+| 5. Objections | 26 objections with diagnosis and a model answer |
 | 6. Close | Summary, two checks, alternative-choice close, real urgency only, stop selling once they decide |
 | 7. Negotiate | Maximum negotiation margin set in advance, give vs. concede, never discount first |
 | 8. Follow up | Reply within the hour, day 1-3-5-7 sequence, messages that activate instead of remind or beg |

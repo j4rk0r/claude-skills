@@ -27,6 +27,13 @@ Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
 | El cliente nombra la técnica | Te pone a prueba | Naturalidad, sin descolocarse | §17 |
 | Piden algo que no puedes dar | Riesgo de un «no» seco | «Lo que hacemos para ayudarle es…» | §18 |
 | «Ya tenemos proveedor» | Satisfecho a medias o inercia | Explorar qué no le resuelve el actual y proponer una prueba pequeña | §19 |
+| «¿Cuánto cuesta?» por mensaje, sin más | Aún no hay valor percibido | Las cuatro piezas: precio orientativo, oportunidad, urgencia real y pregunta | §20 |
+| «Lo estoy viendo, ya me animaré» | Aplazamiento con buenas palabras | Nombrar el aplazamiento con tacto y dar fecha con salida fácil | §21 |
+| «Lo estoy comparando con [competidor]» | Comparación abierta | Reconocer la otra opción y diferenciar con tres razones de su caso | §22 |
+| «Hemos elegido a otro» | Venta perdida | Agradecer, preguntar qué faltó y dejar la puerta abierta | §23 |
+| «Me han dicho que lo vuestro no es bueno» | Prejuicio o mala experiencia ajena | Ponerse en su lugar y contar lo que sí es cierto | §24 |
+| «No sé cuál elegir, deme tiempo» | Exceso de opciones | Resumir cuál encaja con lo que dijo y proponer el paso | §25 |
+| «Mándeme toda la información» | Forma educada de cerrar la conversación | Pedir permiso para entender antes de enviar nada | §26 |
 
 ## 1. «Es caro» / «el precio es muy alto»
 
@@ -49,6 +56,10 @@ Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
 3. Condición de tiempo: «Si lo cerramos ahora, nos encargamos nosotros del transporte» (algo que ya está en tus costes).
 4. Garantía: «Pruébelo; si no cumple lo que le he dicho, le devolvemos el importe [según las condiciones reales]».
 
+**No ofrecer algo más barato sin preguntar.** Saltar a la gama inferior le dice al cliente que crees que no puede pagarlo. Antes, averiguar qué valora; si de verdad el límite es el importe, que sea él quien lo diga.
+
+**Si es verdad que pasa a menudo:** «Es normal comparar. Muchos clientes miran otras opciones y vuelven porque [razón real]». Solo con un hecho comprobado; inventarlo se descubre.
+
 **Respuestas que no funcionan:** «¿Con quién nos compara?», «Somos caros porque somos buenos», listar certificaciones sin conectarlas con su caso, rebajar enseguida, ponerse a la defensiva o despreciar a la competencia. Y bajar el precio sin que nadie lo haya pedido.
 
 ## 2. «¿Me hace un descuento?» (por mensaje o en persona)
@@ -59,6 +70,7 @@ Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
 **Primero, averiguar la duda:** «Claro. Para ayudarle a pensarlo, ¿qué es lo que le hace dudar: el importe, el plazo o algo del producto?».
 **Después, conceder (te adelantas sin que lo pida):** «Para ponérselo más fácil, le incluyo [extra real]. Solo le pido que lo dejemos reservado hoy con la señal».
 Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
+**Variante «el martes lo hablamos»:** anticipar con tacto lo que suele pasar: «Me parece bien. Le confieso que me preocupa que el martes nos cueste coincidir y se quede a medias. ¿Hay algo que le haga dudar y que podamos aclarar ahora?».
 
 ## 4. «Solo tengo esta cantidad»
 **Respuesta:** una alternativa que encaje en lo que sí puede pagar (otra gama, menos unidades, por fases) o facilidades de pago. Si no acepta ninguna, se le deja ir con amabilidad y se programa un recontacto: se puede perder la venta sin perder al cliente.
@@ -83,6 +95,7 @@ Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
 
 ## 10. «Solo estoy mirando»
 **Respuesta:** «Perfecto, mire con calma. No se trata de comprar hoy: si le ayudo a comparar, se lleva una buena decisión o, como mínimo, buena información». Si se va: «Ya que ha venido, pruébelo un momento antes de irse. Le acompaño». Si no compra, que se lleve una buena impresión y un motivo para volver.
+**Variante «no quiero que me atienda nadie»:** pedir una sola cosa y retirarse: «Muy bien. Solo una pregunta para orientarle: ¿lo busca para usted o para regalar? … Perfecto, lo de [tipo] está allí. Si me necesita, estoy aquí». Y cumplirlo: no rondar.
 
 ## 11. «No me fío de los intermediarios» (desconfianza)
 **Respuesta:** reconocerla («Lo entiendo, y es normal después de algunas experiencias»), y responder con lo que se le evita y cómo: «Lo que queremos evitarle es [problema]. Para eso hacemos [proceso concreto y verificable]».
@@ -105,6 +118,7 @@ Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
 ## 16. «Lo tengo que hablar con mi pareja»
 **Diagnóstico.** A veces es real (y hay que facilitar esa conversación: un resumen, una visita conjunta). Otras la provoca el vendedor que siguió hablando cuando el cliente ya había decidido.
 **Respuesta:** si es real, ofrecer una cita con ambos con fecha. Para prevenirla, cuando el cliente decide, se pasa a tramitar la compra.
+**Variante «lo tengo que hablar con mi socio / con la empresa»:** agradecer, conectar y preguntar: «Gracias por decírmelo; tiene sentido que una decisión así se tome en conjunto. Para ayudarle en esa conversación, ¿qué cree que le preguntará?». Después, tres tipos de pregunta para saber dónde está la duda: de información («¿Qué datos le faltan para presentarlo?»), de confianza («¿Hay algo que a usted no le termine de convencer?») y de presupuesto («¿Cómo encaja con lo que tenían previsto?»). Si la otra persona decide, proponer una llamada o videollamada a tres con fecha.
 
 ## 17. El cliente nombra la técnica
 «Esto es una técnica de venta, ¿no?». No descolocarse: «Puede ser, pero lo importante es si le encaja. Pruébelo y juzgue usted».
@@ -116,3 +130,36 @@ Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
 ## 19. «Ya tenemos proveedor»
 **Diagnóstico.** Rara vez es un «no»: es inercia. Cambiar de proveedor tiene un coste (tiempo, riesgo, explicarlo dentro) y nadie lo asume por una diferencia pequeña.
 **Respuesta:** no atacar al proveedor actual. Preguntar: «Tiene sentido. Si pudiera mejorar una sola cosa de lo que tiene ahora, ¿cuál sería?». Con lo que diga, proponer una prueba acotada que no le obligue a cambiar nada («un pedido de prueba», «un mes en un solo departamento») y una fecha para revisar el resultado. Si no hay nada que mejorar, fecha de recontacto y puerta abierta: los proveedores fallan, y el primero al que se llama es el que se acordó de ellos.
+
+## 20. «¿Cuánto cuesta?» por mensaje, sin contexto
+**Diagnóstico.** Aún no hay valor percibido: una cifra sola se compara con cualquier cosa y la conversación termina ahí.
+**Respuesta en cuatro piezas:**
+1. **Precio orientativo:** una horquilla o un «desde» honesto, nunca la cifra cerrada sin saber qué necesita.
+2. **Oportunidad del momento:** una condición real con fecha («este mes incluimos [extra]»). Solo si existe.
+3. **Urgencia real:** plazas, stock o fechas que de verdad se acaban. Solo si es cierto.
+4. **Pregunta final:** que le obligue a contar algo («¿Para cuántas personas sería?», «¿Lo necesita para antes de alguna fecha?»).
+
+Ejemplo: «Depende de lo que necesite: va desde [importe] hasta [importe]. Este mes, además, incluimos [extra real] hasta el [día]. Para darle el precio exacto, ¿para cuántas personas sería?».
+
+## 21. «Lo estoy viendo, ya me animaré» (por mensaje o audio)
+**Diagnóstico.** Aplazamiento con buenas palabras. Insistir lo aleja; no hacer nada lo pierde.
+**Respuesta:** repetir su frase, nombrar con tacto que es un aplazamiento, recordar lo que le sigue costando no resolverlo y cerrar con una fecha y una salida fácil: «Me dice que lo está viendo y lo entiendo. A veces "ya me animaré" se queda en nunca y el problema de [lo que contó] sigue ahí. Le propongo una cosa: si antes del [día] no tengo noticias suyas, lo doy por cerrado y no le insisto más. ¿Le parece justo?». Sin presión: la salida fácil es lo que hace que conteste.
+
+## 22. «Lo estoy comparando con [competidor]»
+**Diagnóstico.** Comparación abierta; aún no ha decidido.
+**Respuesta:** reconocer y diferenciar, sin atacar: «Es una buena opción, hace bien en compararla. Para su caso, hay tres cosas que le conviene mirar. Primero, [diferencia real 1]. Segundo, [diferencia 2]. Tercero, [diferencia 3]. Elija la que más le convenga; si es la nuestra, aquí estamos». Las tres razones salen de lo que contó, no del catálogo.
+
+## 23. «Hemos elegido a otro»
+**Respuesta:** «Gracias por decírmelo, lo valoro. Se puede perder una venta, pero no quiero perder al cliente. ¿Me permite una pregunta? ¿Qué no hicimos lo bastante bien?». Escuchar sin justificarse, agradecer y dejar la puerta abierta: «Si en algún momento algo no sale como esperaba, aquí estoy». Anotar el motivo: es un dato para la siguiente venta.
+
+## 24. «Me han dicho que lo vuestro no es bueno»
+**Diagnóstico.** Prejuicio, rumor o una experiencia ajena. Discutir lo refuerza.
+**Respuesta:** «Me pongo en su lugar: si le han contado eso, es lógico que lo vea así. Déjeme contarle lo que sí puedo demostrarle: [ventaja real con prueba]». Con seguridad tranquila: para convencer hay que estar convencido. Si la crítica tenía base, reconocerla y explicar qué se ha corregido.
+
+## 25. «No sé cuál elegir, deme más tiempo»
+**Diagnóstico.** Demasiadas opciones; forzar «¿este o este?» aumenta la duda.
+**Respuesta:** resumir lo que encaja con lo que dijo: «Me ha contado que lo usa a diario y que le importa [criterio]. Por eso, de los que ha visto, el que mejor le encaja es [opción]. ¿Está todo claro? Entonces, el siguiente paso es…». Si aun así necesita tiempo, fecha concreta.
+
+## 26. «Mándeme toda la información»
+**Diagnóstico.** A menudo es una forma educada de terminar. Enviar el catálogo entero es perderlo.
+**Respuesta:** «Por supuesto. Para enviarle lo que de verdad le sirva y no un dosier genérico, ¿me permite un par de preguntas rápidas?». Con lo que diga, enviar solo lo suyo y acordar cuándo se comenta.

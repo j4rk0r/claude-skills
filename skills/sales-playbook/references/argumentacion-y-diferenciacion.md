@@ -74,3 +74,21 @@ Traducir el producto a lo que de verdad se compra: «No es un seguro, es la tran
 - **Pruebas piloto y muestras:** si el producto ya está funcionando dentro, es más difícil decir que no.
 - Gana quien entiende el problema del negocio y lo traduce en impacto, no quien usa más jerga.
 - **Ampliar la venta:** de un servicio puntual a una relación continua («no un curso, sino el plan de formación anual de toda la empresa»).
+
+## 14. Enumerar, no encadenar
+Las razones encadenadas con comas se pierden. Anunciar cuántas son y numerarlas: «Hay tres razones por las que encaja con usted. Primero, [razón en impacto]. Segundo, [razón]. Tercero, [razón]». Cada una termina en lo que gana el cliente.
+
+## 15. Característica, ganancia, emoción y pertenencia
+Una característica se completa con lo que gana el cliente, cómo se va a sentir y, si es cierto, a qué grupo le acerca: «Tiene [característica], así que [ganancia]; va a estar tranquilo con [situación] y es lo que eligen [tipo de cliente real]». La pertenencia, solo si es verdad.
+
+## 16. Propuesta de valor = producto + empresa
+Lo que hace el producto se copia; lo que hace la empresa (cómo atiende, qué garantiza, qué resuelve después) es más difícil de igualar. Ejemplo ilustrativo: dos tiendas con el mismo artículo y el mismo precio; una entrega e instala el mismo día y la otra no. La diferencia está en la empresa, no en el producto.
+
+## 17. Llevar también la opción superior
+Enseñar siempre la gama superior con su motivo, aunque el cliente acabe eligiendo otra: si no se ofrece, no se vende, y el cliente no sabe que existía.
+
+## 18. Dar la buena noticia, no la mala
+En vez de «no queda en rojo», «lo tenemos en granate, que con lo que me ha contado le queda incluso mejor». Mismo hecho, la conversación sigue en lo que sí hay.
+
+## 19. Foco en el producto activa el precio
+Hablar del producto lleva la conversación al precio; hablar del cliente la lleva al valor. Y para hablar del cliente con seguridad hay que conocer el producto a fondo: las dudas del vendedor se notan.

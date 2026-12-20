@@ -76,3 +76,5 @@ Solo lo que cambia cómo se vende; la motivación genérica no hace falta.
 - **Los nervios no impiden vender;** a menudo hacen la conversación más natural. Lo que sí la estropea es disculparse.
 - **Controlar la reacción ante el enfado:** quien pierde la calma pierde el liderazgo de la conversación.
 - **Objetivos de actividad, no solo de resultado:** llamadas hechas, próximos pasos con fecha y seguimientos enviados. El resultado depende del cliente; la actividad, de quien vende.
+- **Para convencer hay que estar convencido.** Si quien vende no cree en el producto, se nota; conocerlo a fondo es la base de la seguridad.
+- **Foco en el producto, conversación de precio; foco en el cliente, conversación de valor.**

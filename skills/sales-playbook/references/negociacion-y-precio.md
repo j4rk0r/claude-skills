@@ -43,3 +43,14 @@ Compras compara y presiona el precio; con finanzas se negocia con extras sin mov
 
 ## 10. Tres niveles de propuesta
 Llevar a la reunión una propuesta completa, una intermedia y una básica. Si el cliente necesita bajar el importe, se baja el alcance, no el precio de lo mismo.
+
+## 11. Anclaje
+Dar primero el total de un conjunto mayor y después el de lo que necesita: «Las tres piezas juntas serían [importe]; usted solo necesita una: [importe]». La segunda cifra se percibe desde la primera. Las cifras, siempre reales.
+
+## 12. No dar información que no se ha pedido
+Costes internos, márgenes, plazos holgados o la prisa por cerrar el mes: todo lo que se cuenta sin que lo pidan se usa después para negociar.
+
+## 13. Ante un negociador duro
+- Llevar dos o tres propuestas concretas preparadas; no improvisar descuentos en la mesa.
+- Conocer el propio negocio (costes, margen máximo, qué se puede ceder) mejor que él.
+- No negociar con quien no decide: lo que se ceda ahí sirve de suelo para la siguiente ronda.

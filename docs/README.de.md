@@ -529,7 +529,7 @@ sales-playbook ist eine durchgängige Verkaufsmethode zum direkten Anwenden, fü
 
 - **Ratschläge** für jeden Schritt: Akquise, Erstkontakt, Bedarfsanalyse, Argumentation, Einwände, Abschluss, Verhandlung, Nachfassen, Service und Teamführung. Sie diagnostiziert die Ursache, nicht das Symptom.
 - **Skripte** für Anrufe, Besuche, WhatsApp und Pitches, mit [Klammern] für die echten Daten.
-- **19 Einwände** mit Diagnose und Musterantwort.
+- **26 Einwände** mit Diagnose und Musterantwort.
 - **Verhandeln ohne Rabatt**: maximaler Spielraum im Voraus festgelegt, nachgeben vs. zugestehen, jedes Zugeständnis nur gegen eine Bedingung.
 - **Nachfassen**: Antwort innerhalb einer Stunde, Sequenz an Tag 1-3-5-7, Nachrichten, die aktivieren statt erinnern oder betteln.
 - **Rollenspiele**: Claude spielt einen realistischen Kunden und gibt danach Feedback mit einer Note von 0 bis 10 pro Phase.

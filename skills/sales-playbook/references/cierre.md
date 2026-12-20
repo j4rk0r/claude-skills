@@ -56,3 +56,15 @@ Si la demostración ha convencido, cerrar en ese momento; esperar enfría.
 
 ## 15. B2B: cierres parciales
 Antes del cierre final: validación técnica, validación económica, encaje a largo plazo y, a veces, apoyo interno. El departamento de compras compara y negocia precio; el cierre real suele estar en quien sufre el problema en su área.
+
+## 16. Indicar en vez de sugerir
+«¿Quiere probárselo?» invita al no; «Le saco el modelo para que se lo pruebe» lleva al siguiente paso. Indicar con amabilidad, sin imponer: el cliente puede decir que no.
+
+## 17. El complemento, después del sí
+Cuando acepta lo principal, ofrecer el complemento con lo que ahorra en conjunto: «Ya que se lleva [principal], si añade [complemento] le sale [ventaja real] frente a comprarlo después».
+
+## 18. Visitas agrupadas, solo con interesados reales
+Juntar en la misma franja a varias personas interesadas de verdad crea movimiento. Nunca inventar que otro cliente ha dado una señal o está a punto de reservar.
+
+## 19. Un detalle para quien no compra
+Un pequeño gesto (una muestra, un consejo por escrito, algo útil) deja buena impresión y ganas de volver. Sin condiciones ni presión: es servicio, no táctica.

@@ -36,6 +36,12 @@
 | Seguir hablando cuando el cliente se aburre | Observar y escuchar |
 | B2B: creer que compras decide y que solo cuenta el precio; usar jerga para parecer experto | Mapear el grupo de compra; indicadores y resultados |
 | Contenido con gancho y sin valor | Aportar algo real en cada pieza |
+| Encadenar argumentos con comas | Anunciar cuántos son y numerarlos |
+| Dar la mala noticia («no queda en rojo») | Dar la alternativa que sí hay |
+| «Aquí todo es bueno» | Recomendar uno concreto con su motivo |
+| No enseñar la gama superior | Mostrarla siempre, con su porqué |
+| Muletillas como «¿me entiende?» | «¿Me he explicado bien?» |
+| No creer en el producto o no conocerlo a fondo | Conocerlo hasta poder defenderlo con seguridad |
 
 ## Precio y objeciones
 | Error | Alternativa |
@@ -48,6 +54,8 @@
 | Precio bajo con valor percibido aún más bajo | Subir el valor |
 | Culpar al cliente («le pareció caro», «no contesta») | Revisar el proceso propio |
 | Escudarse en «no sé», «no es mi área», «son las normas» | «Lo que hacemos para ayudarle es…» |
+| Contestar «¿cuánto cuesta?» con la cifra sola | Precio orientativo, oportunidad, urgencia real y pregunta |
+| Ofrecer algo más barato sin preguntar | Averiguar qué valora; que el límite lo diga el cliente |
 
 ## Cierre y seguimiento
 | Error | Alternativa |
@@ -64,6 +72,10 @@
 | WhatsApp: audios largos, bloques de texto, sin pregunta | Audios de 30 s, 2-3 líneas, pregunta final |
 | Mensajes largos y formales a quien prefiere lo breve | Corto y en su canal |
 | Copiar y pegar respuestas a los contactos; trabajar por horas, no por objetivos | Mentalidad sénior |
+| Sugerir («¿quiere probárselo?») | Indicar («le saco el modelo para que se lo pruebe») |
+| Dejar la última palabra al cliente sin respuesta | Contestar siempre y terminar en pregunta |
+| Audios sin estructura | Tres puntos y «¿me lo confirma?» |
+| Llamar desde otro número a quien no contesta | Mensaje corto y simpático antes de la llamada |
 
 ## Servicio
 | Error | Alternativa |
@@ -71,6 +83,7 @@
 | Indiferencia ante quien espera o está molesto; amenazar; «no me pagan para esto» | Actuar en el primer nivel; guion para cliente molesto; pasar el caso |
 | Convertir una reclamación en queja; frialdad | Actitud además de solución |
 | Buena bienvenida y mala despedida; personal charlando entre sí | Protocolo de entrada y de salida |
+| Mala cara al recibir; juzgar al cliente con prisa | Tratar a cada uno como el primero del día |
 
 ## Lista rápida para revisar a un comercial
 Rebaja sin que se lo pidan, ruega en el seguimiento, enumera funciones, se disculpa al llamar, cierra preguntando «¿le parece?», cuelga sin fecha. Si aparece alguno, es el primer punto a entrenar.

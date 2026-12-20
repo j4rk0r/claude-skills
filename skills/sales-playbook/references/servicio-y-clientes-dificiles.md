@@ -55,3 +55,12 @@ Quien grita suele estar descargando algo que no tiene que ver contigo.
 - Personal que sigue conversando entre sí cuando entra un cliente.
 - Frialdad, ni saludo ni despedida.
 - Convertir una reclamación en queja por indiferencia o mal humor.
+
+## 10. Humor amable ante la queja de precio
+Una frase ligera y respetuosa rebaja la tensión («Le entiendo, a mí también me gustaría que costara la mitad») y después se explica el valor. Nunca a costa del cliente.
+
+## 11. Un cliente es difícil cuando tú también lo eres
+No juzgar al cliente con prisa o de mal humor; tratar a cada uno como si fuera el primero del día. Muchas veces la dificultad nace de la primera reacción del vendedor.
+
+## 12. Lo que mira un cliente misterioso
+Disposición al recibir, si ofrece venta cruzada y la gama superior, el importe medio del ticket, el entusiasmo al explicar y cómo resuelve situaciones difíciles. Es una buena lista para revisarse uno mismo.

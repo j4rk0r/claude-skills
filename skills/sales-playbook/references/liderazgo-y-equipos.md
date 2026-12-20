@@ -48,3 +48,21 @@ Ejemplo ilustrativo: en una formación, el director general reparte agua y borra
 
 ## 14. Formar con energía
 Las sesiones de tarde necesitan dinámicas: preguntas al grupo, ejercicios por parejas, role-plays cortos. Posturas cerradas o recostadas indican que la sala se está apagando.
+
+## 15. Métricas que importan
+Tasa de conversión, importe medio del ticket (si baja, probablemente sobran descuentos) y previsión de lo que está en negociación. Con eso se ve dónde entrenar.
+
+## 16. Controlar es aportar
+Revisar no es humillar: se revisa para ayudar. Un manual de preguntas común, unas pocas reglas no negociables del equipo y la revisión periódica de los WhatsApp (ortografía, tiempo de respuesta, si termina en pregunta) dan más que las broncas.
+
+## 17. Contratar mejor
+En la entrevista: «¿Qué sabe de nosotros?» y «Hágame usted una pregunta» (la calidad de la pregunta dice mucho). Después, un periodo de prueba en el terreno, no solo en la oficina.
+
+## 18. Corregir y motivar
+Celebrar los avances pequeños, centrarse en el problema y no en la persona, y empezar por lo que está bien. El orden de autoridad: primero liderazgo, después jerarquía y, solo en último caso, poder.
+
+## 19. Ver el trabajo del otro
+Intercambiar puestos un día entre áreas (ventas, almacén, atención) reduce los roces y mejora la coordinación.
+
+## 20. Errores del formador
+No adaptar el nivel al grupo, aburrir y no comprobar qué se ha aprendido (una prueba corta o un role-play al final).

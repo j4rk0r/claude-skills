@@ -91,3 +91,14 @@ Explicar desde el principio cómo va a ir la conversación: primero un par de pr
 
 - **WhatsApp:** un saludo que se salga de lo habitual y termine en pregunta. Resto de reglas en `whatsapp-y-seguimiento.md`.
 - **Videollamada:** centrado y cerca de la cámara, saludar a cada asistente por su nombre, voz algo más alta de lo habitual, cuerpo ligeramente inclinado hacia delante y mirada en la pantalla.
+
+## 8. Contactos que no responden
+No llamar en frío desde otro número a quien no contesta: lo vive como acoso. Primero un mensaje corto y simpático que explique quién es y por qué escribe; después, la llamada.
+
+## 9. Al teléfono, más calidez
+Por teléfono no hay cara: el tono hace de emoticono. Más calidez y más seguridad que en persona, y un cambio de inflexión de voz en el momento clave (el beneficio, la propuesta) para que se note.
+
+## 10. Que se acuerden de ti
+- **Recordación:** repetición, una emoción asociada, palabras propias que nadie más usa y ser el primero en una categoría concreta.
+- **Un objeto útil con la marca** que se quede en la mesa del cliente (algo que use, no un folleto).
+- **Público objetivo:** si se vende a todos, no se vende a nadie. Especializarse en un tipo de cliente hace el mensaje más fácil de recordar.
