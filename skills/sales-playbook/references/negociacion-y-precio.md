@@ -12,6 +12,7 @@ Sin titubeos ni justificaciones: «El conjunto son [importe], con todo lo que he
 - **De entrada, no.** Se negocia por intereses y con extras, no con rebajas. Nunca bajar sin que lo pidan.
 - **Como último recurso, una rebaja pequeña y a cambio de algo:** volumen, pago adelantado, plazo de compromiso, testimonio o caso de éxito. Nunca la cifra que pide el cliente.
 - Ejemplo ilustrativo: si el cliente pide un 20 % menos, se mantiene el precio y se ofrece un extra; si aun así hace falta, se concede un 2-3 % con una condición.
+- No aplica a un límite real de presupuesto: ahí se baja alcance (rama 5 del árbol de «es caro» del SKILL.md).
 
 ## 4. Margen máximo de negociación
 Antes de sentarse, decidir hasta dónde, hasta cuándo y a cambio de qué se puede ceder. Darlo por escrito al equipo («qué se puede ceder y conceder, y hasta dónde») y practicarlo, en lugar de pedirle que negocie con las manos vacías.
@@ -54,3 +55,23 @@ Costes internos, márgenes, plazos holgados o la prisa por cerrar el mes: todo l
 - Llevar dos o tres propuestas concretas preparadas; no improvisar descuentos en la mesa.
 - Conocer el propio negocio (costes, margen máximo, qué se puede ceder) mejor que él.
 - No negociar con quien no decide: lo que se ceda ahí sirve de suelo para la siguiente ronda.
+
+**El comprador depredador.** Es el que detecta la inseguridad y la usa. Gana poder con cuatro cosas:
+1. La improvisación: soluciones y descuentos inventados en el momento.
+2. Una actitud débil o desganada, o lo contrario, soberbia.
+3. Que conozcas poco tu negocio: tu diferencial, con quién compites, qué puedes resolver a medio plazo y tu margen máximo.
+4. La información que das sin que te la pidan (plazos, límites, prisas, costes), que después usa en tu contra (§12).
+
+Con él, el «todos ganamos» no aplica: no busca un acuerdo equilibrado, sino todo lo que pueda sacar. No hay que convencerle de que sea justo, sino no darle munición: ir preparado, con el cliente investigado, dos o tres propuestas concretas, el margen decidido y un tono firme y educado.
+
+## 14. Cómo se pierde fuerza negociando
+- **Ceder poco a poco.** Un ajuste pequeño, luego otro «para cerrar», luego otro: al final se ha dado más que con una rebaja clara y el cliente ha aprendido que insistir funciona. Cada ajuste necesita su contrapartida y todos caben dentro del margen preparado (§4); lo que pase de ahí no se da.
+- **Perder la cabeza fría.** Quien se emociona en la reunión (por ganas de cerrar, por nervios o por enfado) habla de más, regala de más y baja el precio demasiado pronto. Si hace falta, se pide una pausa o se cita para el día siguiente con la propuesta por escrito.
+- **No creer en el producto.** Quien no está convencido del valor acepta cualquier ajuste «con tal de cerrar». La seguridad sale de conocer el producto y el negocio.
+
+## 15. El comprador que propone facturar de más
+Si un comprador propone facturar un importe mayor del real y quedarse él la diferencia («y así te aseguro el pedido»), la respuesta es no, aunque cueste el pedido. Es un soborno a quien compra en nombre de su empresa, en España puede ser delito de corrupción en los negocios, y deja al vendedor y a su empresa en manos de quien lo propuso. Se rechaza con calma, sin sermón, y se avisa al responsable propio: «Eso no lo hacemos. Si le parece, seguimos con la propuesta en las condiciones que hemos hablado».
+
+## 16. El ticket medio se va en descuentos
+- Si el importe medio por venta baja mes a mes, lo normal es que el equipo esté dando más descuentos de los que dice: es la primera métrica que lo delata (`liderazgo-y-equipos.md` §14).
+- El ticket sube con complementos y gama superior ofrecidos con su motivo (`cierre.md` §11 y §17), no con rebajas.

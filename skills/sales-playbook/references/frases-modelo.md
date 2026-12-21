@@ -13,9 +13,11 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «[Nombre del contacto común] me pidió que le llamara; ya trabaja con nosotros en [servicio].»
 - «Sé que recibe muchas llamadas así, por eso le pido solo un minuto. Si no le encaja, no le vuelvo a llamar.»
 - «Antes de llamarle vi que [dato investigado]. Por eso pensé que esto podía interesarle.»
+- Llamada entrante: «[Negocio], buenos días, le atiende [nombre]. Gracias por llamarnos. Para darle la información que le sirva, ¿me permite antes un par de preguntas?»
 
 ## Anunciar el camino
 - «Le propongo esto: primero un par de preguntas para entender qué necesita, después le cuento lo que encaja, resolvemos dudas y vemos el siguiente paso.»
+- «Sé que lo normal sería que le contara primero cómo trabajamos, y lo haré. Pero antes me gustaría entenderle. ¿Me permite unas preguntas?»
 
 ## Descubrimiento
 - «¿Me permite dos preguntas para recomendarle bien?»
@@ -48,6 +50,8 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 - «Es una buena opción, hace bien en compararla. Para su caso, mire tres cosas…»
 - «Se puede perder una venta, pero no quiero perder al cliente. ¿Qué no hicimos lo bastante bien?»
 - «Por supuesto se la envío. Para mandarle lo que le sirva, ¿me permite un par de preguntas?»
+- «Me parece bien que compare. Para que lo haga con todo, ¿qué es lo que le haría decidirse por uno u otro?»
+- «Gracias por decírmelo; me ayuda a entender cómo ayudarle mejor. ¿Hay alguna otra manera en que le pueda ayudar?»
 
 ## Precio y negociación
 - «El conjunto son [importe], con todo lo que hemos visto incluido.»
@@ -66,9 +70,10 @@ Frases de partida para adaptar al producto, al mercado y al registro del cliente
 
 ## Seguimiento y WhatsApp
 - «Hola, [nombre]. Le resumo lo que hablamos: [1 línea]. ¿Le encaja que lo dejemos en marcha esta semana?»
-- «Le comparto un caso parecido al suyo: [enlace o dato]. ¿Le ayuda a decidir?»
+- «Le comparto un caso parecido al suyo: [enlace o dato]. ¿Qué se parece más a su caso: [A] o [B]?»
 - «Ha quedado libre [fecha o unidad] que me pidió. ¿Se la reservo?»
-- «Si ahora no es el momento, dígamelo sin problema y le escribo en [mes].»
+- Día 7: «[Nombre], para no dejar a medias lo de [su problema], le propongo verlo y dejarlo decidido: ¿el [día] a las [hora] o el [día] a las [hora]?»
+- Tras el día 7: «Dejo esto en pausa por mi parte; si en [mes] vuelve a tener [problema], ¿le escribo entonces o prefiere que lo cerremos aquí?»
 - «Según lo acordado, nos vemos el [día] a las [hora] en [lugar].»
 - «En la propuesta incluimos los tres puntos que quería mejorar: [1], [2] y [3]. ¿Por cuál empezamos?»
 - «Si antes del [día] no tengo noticias suyas, lo doy por cerrado y no le insisto más. ¿Le parece justo?»

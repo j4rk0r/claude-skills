@@ -1,6 +1,6 @@
 ---
 name: cold-calling
-description: "Evidence-based cold calling and cold outreach for consultative B2B services (agencies, consultancies, software, professional services), in Spanish (Spain). Picks who to contact from verifiable signals, writes cold call, email or LinkedIn openers around one checkable observation, preps discovery calls, scopes a paid pilot useful even if the client stops, designs lead magnets and sets pipeline metrics and dated follow-ups. MUST be used when the user asks who to contact, how to open a cold call or message to a company, how to prepare a discovery meeting, how to scope a first paid phase or how to measure sales activity. Triggers: 'llamada en frío', 'contacto en frío', 'a quién contacto', 'prospección', 'primer mensaje en frío', 'reunión de diagnóstico', 'piloto', 'lead magnet', 'embudo', 'métricas comerciales', 'cold calling', 'cold outreach', 'cold email', 'discovery call', 'pilot scope'. Not for B2C selling, objection role-plays or WhatsApp sequences (sales-playbook), ad copy, SEO or bulk automated sending."
+description: "Evidence-based cold calling and cold outreach for consultative B2B services (agencies, consultancies, software), in Spanish (Spain). Picks who to contact from verifiable signals, writes cold call, email or LinkedIn openers around one checkable observation, preps discovery calls, scopes a paid pilot, designs lead magnets, sets pipeline metrics. MUST be used to choose who to contact, open a cold call or message, prepare a discovery meeting, scope a first paid phase, measure sales activity or prepare a public tender. Triggers: 'llamada en frío', 'a quién contacto', 'prospección', 'mensaje en frío', 'LinkedIn', 'reunión de diagnóstico', 'piloto', 'lead magnet', 'embudo', 'licitación', 'pidió información y no contesta', 'cold email'. Boundary: prospecting, first-phase pricing and B2B leads who asked for information go here; scripted objection replies, WhatsApp and the 1-3-5-7 sequence of a sale under way go to sales-playbook. Not for B2C, ads, SEO or bulk sending."
 allowed-tools: Read, WebSearch, WebFetch
 ---
 
@@ -29,6 +29,8 @@ Para empresas de servicios B2B consultivos (agencia, consultora, desarrollo de s
 | Propuesta, piloto, primera fase pagada, casos de éxito | Primer tramo útil aunque no siga, con lo que se lleva y lo que no incluye | `references/oferta-piloto-y-prueba.md` | `seleccion-y-senales.md`, `primer-contacto.md` |
 | Lead magnet, escalera de valor, canales, embudo | Recurso que resuelve una parte real y paso siguiente; una variable cada vez | `references/captacion-y-embudo.md` | `reunion-de-diagnostico.md` |
 | Métricas comerciales, pipeline, seguimiento | Etapas separadas, coste y horas, motivo y fecha en cada seguimiento | `references/metricas-y-seguimiento.md` | `primer-contacto.md`, `captacion-y-embudo.md` |
+| Pidió información y no contesta | Recordar su motivo, sin reproche, otro formato y una pregunta de una línea; si es de compras, qué necesita para comparar o aprobar | `references/primer-contacto.md` §7 | `captacion-y-embudo.md`, `seleccion-y-senales.md` |
+| Concurso o licitación | Expediente anterior, solvencia, consultas preliminares del mercado (LCSP art. 115) y sus efectos (art. 70) y decisión de presentarse | `references/seleccion-y-senales.md` §3 | `primer-contacto.md`, `captacion-y-embudo.md` |
 | Ejemplo completo de principio a fin | Señal → notas → contacto → reunión → primer tramo | `references/ejemplos-trabajados.md` | El resto, salvo que pida profundizar en un paso |
 
 Para objeciones de cualquier tipo con frase modelo, role-plays, negociación de descuentos o secuencias de WhatsApp, remitir a **sales-playbook** en lugar de improvisarlo aquí.
@@ -46,9 +48,11 @@ Dentro de cada nivel, desempatan la operación, el problema y quién puede decid
 
 ## Árbol de «es caro» en B2B
 
+Es el precio del primer tramo o piloto durante la prospección B2B. Las respuestas a objeciones en una venta en curso (frases modelo, descuentos, negociación) están en **sales-playbook**.
+
 Antes de tocar el precio, averiguar cuál de estos es:
 
-1. **No hay presupuesto** → no se resuelve explicando mejor. Bajar alcance a un primer tramo que dé un resultado real, o reserva con fecha de recontacto. Se pierde la venta, no la relación.
+1. **No hay presupuesto** → no se resuelve explicando mejor. Bajar alcance a un primer tramo que dé un resultado real, o reserva (fecha de recontacto solo si la persona la ha dado; si no, se revisa cuando aparezca una señal nueva). Se pierde la venta, no la relación.
 2. **Compara con otro alcance** → poner los dos alcances en la misma tabla (qué incluye, qué valida, qué queda abierto). A menudo el más barato no incluye la parte que el comprador teme.
 3. **No ve todavía la diferencia** → falta prueba, no descuento: un caso comparable con permiso, una demostración o un primer tramo que la haga visible.
 4. **Es un paso formal de aprobación** (compras, dirección financiera) → no es una objeción; preguntar qué necesita esa persona para aprobar y prepararlo.
@@ -113,7 +117,8 @@ Si alguna respuesta es «no», se arregla antes de escribir o se deja la empresa
 - **El usuario quiere un mensaje «para mandar a cien empresas»:** se puede escribir una estructura común, pero cada envío necesita su observación propia. Si pide automatizarlo a escala, avisar del riesgo para su cuenta y su dominio y de la normativa de comunicaciones comerciales; proponer un volumen que pueda revisar a mano.
 - **La señal es de un tercero** (un proveedor anterior lo comenta, un antiguo empleado): no usar información confidencial ni citar a quien la dio sin permiso.
 - **La persona de recepción filtra la llamada:** decir quién llama, de qué empresa y por qué en una frase verdadera; pedir a quién corresponde el tema. Ni urgencia inventada ni familiaridad fingida.
-- **Contestan «ahora no»:** preguntar qué tendría que pasar para que fuera buen momento y acordar fecha; si no hay ninguna, reserva sin seguimiento.
+- **Pidieron información y dejan en visto, o un perfil júnior no consigue la cita:** reactivar con otro formato o que entre alguien con más experiencia (`references/primer-contacto.md` §7).
+- **Contestan «ahora no»:** preguntar qué tendría que pasar para que fuera buen momento y acordar fecha; si no da ninguna, reserva: se revisa cuando aparezca una señal nueva.
 - **Comprador con mala experiencia previa** (proyecto a medias, subcontrata que desapareció): el primer tramo debe reducir justo ese miedo (validar antes de programar, entregables que se quedan aunque no siga).
 - **Sector regulado o datos personales en juego** (salud, finanzas, administración pública): las promesas y la recogida de datos se adaptan a lo que la ley permite; avisar de que lo revise quien lleve el cumplimiento.
 - **Normativa del canal:** llamadas, correos y mensajes comerciales tienen reglas distintas según el país y si el destinatario es una persona o una empresa (en España, protección de datos, la LSSI para comunicaciones electrónicas y las normas de llamadas comerciales). Ante una campaña, recordarlo sin dar asesoramiento legal cerrado.

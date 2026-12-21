@@ -37,32 +37,27 @@ Quien vende propone el siguiente paso con opciones concretas; no pregunta si le 
 ### Seguridad con calidez
 La gente confía en quien transmite seguridad y a la vez se preocupa por ella. Disculparse continuamente o dudar al hablar resta credibilidad.
 
+### Vender es cinco cosas a la vez
+- **Control:** saber si todo va hacia el objetivo (tasa de conversión, ticket medio, reclamaciones, venta planificada del día), no vigilar por vigilar.
+- **Seguimiento:** muchas ventas llegan al tercer, cuarto o quinto contacto.
+- **Preguntas:** sin diagnóstico, se acierta por suerte.
+- **Movimiento:** captar, mantener, recuperar y responder; quien se queda quieto esperando no vende.
+- **Control emocional:** quien pierde la calma pierde la conversación.
+
 ### Sin método, vender es suerte
 Hace falta un proceso con etapas claras, guiones y respuestas preparadas. Sin eso, cada vendedor improvisa a su manera y los resultados dependen del día.
-
-### Experiencia no es entrenamiento
-Llevar años vendiendo no garantiza hacerlo bien. Practicar, revisar grabaciones y leer marca la diferencia.
-
-### El «no» enseña
-Cada rechazo dice algo sobre el mensaje, el público o el momento. Analizarlo es más útil que lamentarlo.
 
 ### Se puede perder una venta sin perder al cliente
 Un seguimiento respetuoso y no cerrar nunca la puerta con un «no» seco mantienen la relación para la siguiente ocasión.
 
 ### El objetivo es que vuelva
-La primera venta es el principio. Venta cruzada, posventa y contacto continuo hacen rentable al cliente.
-
-### La gente vuelve por cómo se sintió
-Detrás de cada compra hay una experiencia. Un buen servicio ya es lo mínimo esperado; la diferencia está en los detalles.
+La primera venta es el principio: venta cruzada, posventa y contacto continuo hacen rentable al cliente, y vuelve por cómo se sintió, no por la ficha técnica.
 
 ### No prejuzgar
 La apariencia no dice cuánto puede gastar ni cuánto le interesa. Primero se pregunta.
 
 ### Recordación
 Para comprar a alguien primero hay que recordarlo. Presencia constante y útil (contenido que enseña algo, casos, demostraciones) hace que te tengan en cuenta cuando surge la necesidad.
-
-### El cliente actual
-Está más informado, compara más y tiene menos paciencia. Quiere saber pronto si le sirve o no. Nada de rodeos ni de frases de catálogo.
 
 ### Evidencia
 Un vídeo, una demostración o un caso comprobable convencen más que cualquier adjetivo.
@@ -74,7 +69,8 @@ Solo lo que cambia cómo se vende; la motivación genérica no hace falta.
 - **El «no» es un dato.** Cada rechazo dice algo del mensaje, del público o del momento. Anotar el motivo de cada «no» durante dos semanas suele revelar un patrón (por ejemplo, todos llegan tras dar el precio por mensaje).
 - **Grabarse y revisarse.** Nadie suele decirte tus fallos. Escuchar una llamada propia con la lista de `errores-tipicos.md` al lado enseña más que diez consejos.
 - **Los nervios no impiden vender;** a menudo hacen la conversación más natural. Lo que sí la estropea es disculparse.
-- **Controlar la reacción ante el enfado:** quien pierde la calma pierde el liderazgo de la conversación.
+- **Quien más años lleva es quien más debe entrenar.** La experiencia fija costumbres, también las malas; el veterano que no practica acaba repitiendo lo que ya no funciona.
+- **Ejecutar pesa más que planificar.** Un plan perfecto sin llamadas hechas no vende. Lista sencilla en tres columnas (pendiente, en curso, hecho) y cada día algo pasa de una a la siguiente; lo que lleva semanas en «pendiente» se hace hoy o se tacha.
 - **Objetivos de actividad, no solo de resultado:** llamadas hechas, próximos pasos con fecha y seguimientos enviados. El resultado depende del cliente; la actividad, de quien vende.
 - **Para convencer hay que estar convencido.** Si quien vende no cree en el producto, se nota; conocerlo a fondo es la base de la seguridad.
 - **Foco en el producto, conversación de precio; foco en el cliente, conversación de valor.**

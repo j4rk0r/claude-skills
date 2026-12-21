@@ -578,7 +578,7 @@ sales-playbook es un método de venta de principio a fin para aplicarlo en el mo
 
 - **Consejos** para cualquier paso: atraer, primer contacto, descubrimiento, argumento, objeciones, cierre, negociación, seguimiento, servicio y liderazgo de equipos. Diagnostica la causa, no el síntoma.
 - **Guiones** de llamada, visita, WhatsApp y presentación, con [corchetes] para los datos reales.
-- **26 objeciones** con diagnóstico y respuesta modelo («es caro», «me lo tengo que pensar», «llámame luego», «solo estoy mirando»…).
+- **27 objeciones** con diagnóstico y respuesta modelo («es caro», «me lo tengo que pensar», «llámame luego», «solo estoy mirando»…).
 - **Negociación sin rebajar**: margen máximo fijado de antemano, ceder frente a conceder, toda concesión con su condición.
 - **Seguimiento**: responder en la primera hora, secuencia de los días 1-3-5-7, mensajes que activan en lugar de recordar o suplicar.
 - **Role-plays**: Claude hace de cliente realista y después da feedback con nota de 0 a 10 por fase.

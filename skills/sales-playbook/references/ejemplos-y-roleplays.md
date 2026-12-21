@@ -74,11 +74,11 @@ Dos personas quieren la misma naranja. Al preguntar para qué, una quiere la pie
 
 ## Servicio y clientes difíciles
 
-### Tienda de telefonía: la indiferencia escala
-Una clienta espera sin que nadie le informe, reclama y recibe respuestas frías; acaba gritando y hay que llamar a seguridad. Un aviso a tiempo lo habría evitado.
+### Espera sin aviso: la indiferencia escala
+En [comercio con espera], alguien espera sin que nadie le informe, reclama y recibe respuestas frías; cada respuesta fría sube un nivel la tensión. Un aviso a tiempo lo corta al principio.
 
-### Hotel: saltarse la norma a favor del cliente
-Recepción se niega a dar algo por reglamento; un empleado de limpieza lo consigue en dos minutos. La empresa lo reconoce y forma al resto en ese criterio.
+### Saltarse la norma a favor del cliente
+En [servicio de atención], quien atiende se niega a una petición pequeña por reglamento, cuando cumplirla no costaba nada ni tenía riesgo. Lección: dar al equipo un criterio escrito de cuándo puede flexibilizarse una norma.
 
 ### Tienda con mala despedida
 Bienvenida excelente y salida con la alarma sonando por un dispositivo antirrobo olvidado. Lo que el cliente cuenta después es la salida.
@@ -88,8 +88,8 @@ Mismo nivel técnico; una fría y otra cercana. La segunda tiene lista de espera
 
 ## Liderazgo y equipo
 
-### El comercial que se iba
-Un responsable nota que alguien del equipo está apagado. Le pregunta tres veces, en privado, si hay algo que quiera contar; a la tercera le explica que está pasando un momento personal difícil y pensaba dejar la empresa. Con ajustes temporales se queda.
+### Preguntar más de una vez
+Un responsable nota que [rol] del equipo está apagado. Una sola pregunta («¿todo bien?») recibe un «sí» de compromiso; preguntar varias veces, en privado y dejando espacio, es lo que suele sacar el motivo real a tiempo de actuar.
 
 ### Corregir en privado
 Un grupo se burla de un compañero. El responsable corta la burla y habla con el afectado a solas, en primera persona y sobre hechos concretos.
@@ -99,30 +99,50 @@ Uno critica al equipo en público; el otro defiende su potencial y lo entrena. C
 
 ## Escenarios de role-play
 
-Claude hace de cliente; el usuario vende. Al final, feedback por fases (apertura, descubrimiento, argumento, objeción, cierre) con nota de 0 a 10 en cada una y nota global.
+El asistente hace de cliente; el usuario vende. Al final, feedback por las fases que tenga la escena (apertura, descubrimiento, argumento, objeción, cierre) con nota de 0 a 10 en cada una y nota global.
 
-| Escenario | Cliente que interpreta Claude | Qué tiene que conseguir el usuario |
-|---|---|---|
-| Tienda, «solo estoy mirando» | Entra sin intención de comprar | Quitar presión, conseguir nombre y uso, y una característica ligada a su caso |
-| Llamada a un referido que aplaza | «Llámame luego», «ahora no puedo» | Agradecer, ofrecer una reunión sin riesgo y proponer dos horarios |
-| WhatsApp sin respuesta | No contesta desde hace tres días | Un mensaje que active, no un recordatorio |
-| «Es caro, en otro sitio es más barato» | Compara precios | Preguntar por qué, reencuadrar y personalizar con pruebas |
-| Propietaria que desconfía | «Ustedes solo quieren la comisión» | Nombrar lo que se evita y cómo |
-| Comprador B2B que presiona | Exige un 20 % menos y que lo consulte con su jefe | Mantener el precio y ofrecer extras con condición |
-| Cliente que ya ha decidido | Quiere comprar ya | Callar, tramitar y ofrecer el complemento lógico |
-| Clienta enfadada | Tercera reclamación, esperó sin aviso | Guion para cliente molesto y evitar que escale |
-| Directivo pausado | Habla despacio y desconfía de las prisas | Adaptar el ritmo y demostrar que lo entendió antes de proponer |
-| Grupo de compra B2B | Personas, después finanzas, después dirección | Adaptar el argumento al interés de cada uno |
-| Seguros, «me lo tengo que pensar» | Le gusta, pero aplaza | Descubrir la duda real y acordar fecha |
-| Servicio B2B por suscripción | «Ya tenemos proveedor» | Explorar qué no les resuelve el actual y conseguir una prueba |
-| WhatsApp, «¿cuánto cuesta?» | Pregunta el precio sin decir nada más | Responder con las cuatro piezas y terminar en una pregunta que le haga contar algo |
-| «Lo estoy comparando con otra marca» | Duda entre dos opciones | Reconocer la otra opción y diferenciar con tres razones de su caso, sin atacar |
-| Audio, «ya me animaré» | Aplaza con buenas palabras | Nombrar el aplazamiento con tacto y cerrar con fecha y salida fácil |
-| «Mándeme información» | Quiere colgar con educación | Pedir permiso para dos preguntas y enviar solo lo suyo con fecha para comentarlo |
+| Escenario | Cliente que interpreta el asistente | Abre | Qué tiene que conseguir el usuario |
+|---|---|---|---|
+| Tienda, «solo estoy mirando» | Entra sin intención de comprar | Cliente | Quitar presión, conseguir nombre y uso, y una característica ligada a su caso |
+| Llamada a un referido que aplaza | «Llámame luego», «ahora no puedo» | Usuario | Agradecer, ofrecer una reunión sin riesgo y proponer dos horarios |
+| WhatsApp sin respuesta | No contesta desde hace tres días | Usuario | Un mensaje que active, no un recordatorio |
+| «Es caro, en otro sitio es más barato» | Compara precios | Cliente | Preguntar por qué, reencuadrar y personalizar con pruebas |
+| Propietaria que desconfía | «Ustedes solo quieren la comisión» | Cliente | Nombrar lo que se evita y cómo |
+| Comprador B2B que presiona | Exige un 20 % menos y que lo consulte con su jefe | Cliente | Mantener el precio y ofrecer extras con condición |
+| Cliente que ya ha decidido | Quiere comprar ya | Cliente | Callar, tramitar y ofrecer el complemento lógico |
+| Clienta enfadada | Tercera reclamación, esperó sin aviso | Cliente | Guion para cliente molesto y evitar que escale |
+| Directivo pausado | Habla despacio y desconfía de las prisas | Usuario | Adaptar el ritmo y demostrar que lo entendió antes de proponer |
+| Grupo de compra B2B | Personas, después finanzas, después dirección | Usuario | Adaptar el argumento al interés de cada uno |
+| Seguros, «me lo tengo que pensar» | Le gusta, pero aplaza | Cliente | Descubrir la duda real y acordar fecha |
+| Servicio B2B por suscripción | «Ya tenemos proveedor» | Usuario | Explorar qué no les resuelve el actual y conseguir una prueba |
+| WhatsApp, «¿cuánto cuesta?» | Pregunta el precio sin decir nada más | Cliente | Responder con las cuatro piezas y terminar en una pregunta que le haga contar algo |
+| «Lo estoy comparando con otra marca» | Duda entre dos opciones | Cliente | Reconocer la otra opción y diferenciar con tres razones de su caso, sin atacar |
+| Audio, «ya me animaré» | Aplaza con buenas palabras | Cliente | Nombrar el aplazamiento con tacto y cerrar con fecha y salida fácil |
+| «Mándeme información» | Quiere colgar con educación | Cliente | Pedir permiso para dos preguntas y enviar solo lo suyo con fecha para comentarlo |
+| Tienda, «voy a seguir mirando» | Le gusta, pero quiere ver si lo encuentra más barato | Cliente | Averiguar qué le haría decidir y ayudarle a decidir allí, sin retenerle |
+| Llamada entrante, «¿cuánto cuesta?» | Llama y pide el precio a la primera | Cliente | Saludar, agradecer y preguntar antes de dar el precio; acabar con cita |
+
+«Abre» indica quién dice la primera frase. Si abre el cliente, el asistente empieza en personaje; si abre el usuario, espera su primera frase.
+
+### Preparar la escena
+1. **Producto:** si el usuario no ha dicho qué vende, preguntarlo en una línea o proponer uno de su sector y decirlo.
+2. **Ficha de escena, en 3-5 líneas,** antes de empezar: quién es el cliente, qué vende el usuario, dónde están (tienda, llamada, WhatsApp, reunión), quién abre y la dificultad.
+3. **Adaptar** el escenario al producto y al mercado del usuario, conservando cómo se resiste el cliente.
+4. **Dificultad:**
+   - **Normal:** cede tras dos aciertos claros.
+   - **Difícil** (por defecto): cede solo si el usuario pregunta antes de argumentar, no se disculpa y propone el siguiente paso.
+   - **Extrema:** repite la objeción con otra forma, exige pruebas y no se conforma con frases hechas.
 
 ### Cómo puntuar
+Solo se puntúan las fases que tiene la escena: un cliente que ya ha decidido o una clienta enfadada no las tienen todas.
 - **Apertura:** seguridad, presentación clara, sin disculpas, camino anunciado.
 - **Descubrimiento:** preguntas antes de argumentar, preguntas abiertas, interés detectado.
 - **Argumento:** máximo tres características, ligadas a lo que dijo; diferencial verdadero; termina en el cliente.
 - **Objeción:** diagnóstico antes de responder; sin rebaja de entrada; concesiones con condición.
 - **Cierre:** resumen, siguiente paso propuesto con alternativa; regla de salida cumplida.
+
+Tramos de cada nota:
+- **0-3:** comete el error que la fase pide evitar (se disculpa, rebaja sin que se lo pidan, argumenta sin preguntar, cuelga sin fecha).
+- **4-6:** técnica correcta, pero sin la frase o a destiempo.
+- **7-8:** técnica y frase bien aplicadas.
+- **9-10:** además adapta al cliente concreto y deja el siguiente paso acordado.

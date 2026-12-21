@@ -73,4 +73,4 @@ Qué no se dice: «vuestra web es vulnerable», «podríais perder los datos de 
 | Taller B | Reseñas recientes quejándose de no poder pedir cita en línea | 2 | Demostrada | Contactar; comprobar si ya lo han cambiado |
 | Clínica C | Gestor fuera de soporte oficial | 3 | Inferida | Llamar preguntando qué tienen previsto |
 | Hotel D | Web con diseño antiguo | Reserva | Inferida | Buscar evidencia de que les limite |
-| Fábrica E | Vacante de desarrollador interno | Reserva | Inferida | No contactar como proveedor; revisar en tres meses si sigue sin cubrir |
+| Fábrica E | Vacante de desarrollador interno | Reserva | Inferida | No contactar como proveedor; reserva: se revisa si aparece una señal nueva (p. ej., que reconozcan que la vacante lleva meses sin cubrirse) |

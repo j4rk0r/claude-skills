@@ -34,7 +34,7 @@ Cada seguimiento registrado lleva:
 - **Fecha acordada,** no «la semana que viene».
 - **Quién hará qué:** qué hace el usuario y qué tiene que aportar el cliente.
 
-Si no hay necesidad abierta, el caso pasa a **reserva** en lugar de seguir insistiendo. La reserva se revisa por evento (una señal nueva), no por calendario fijo.
+Si no hay necesidad abierta, el caso pasa a **reserva** en lugar de seguir insistiendo. En reserva, fecha de recontacto solo si la persona la ha dado; si no, se revisa cuando aparezca una señal nueva.
 
 ## 4. Registro mínimo por oportunidad
 

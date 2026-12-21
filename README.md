@@ -632,7 +632,7 @@ sales-playbook is an end-to-end sales method you can apply on the spot, for B2C 
 
 - **Advice** for any step: attract, first contact, discovery, pitch, objections, close, negotiation, follow-up, service and team leadership. Diagnoses the cause, not the symptom.
 - **Scripts** for calls, visits, WhatsApp and pitches, with [brackets] for the real data you must fill in.
-- **26 objections** with diagnosis and a model answer ("es caro", "me lo tengo que pensar", "llámame luego", "solo estoy mirando"...).
+- **27 objections** with diagnosis and a model answer ("es caro", "me lo tengo que pensar", "llámame luego", "solo estoy mirando"...).
 - **Negotiation without discounting**: maximum margin set in advance, give vs. concede, a concession always comes with a condition.
 - **Follow-up**: reply within the hour, day 1-3-5-7 sequence, messages that activate instead of remind or beg.
 - **Role-plays**: Claude plays a realistic customer, then gives feedback and a 0-10 score per phase.

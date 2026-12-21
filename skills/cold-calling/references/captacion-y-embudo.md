@@ -48,6 +48,12 @@ No llevar a todos al mismo formulario genérico: decir qué pasará después de 
 - Comprobar que el origen de cada contacto se registra (si no, no se podrá saber qué canal funciona).
 - Comprobar quién recibe el contacto y en cuánto tiempo responde.
 
+**El tiempo de respuesta pesa más de lo que parece.** Quien deja sus datos o escribe por su cuenta está decidiendo en ese momento. Se mide en horas, no en días: cada día sin respuesta es un día en que puede estar hablando con otro. Por eso:
+
+- Fijar quién contesta los contactos entrantes, en qué horario y qué pasa fuera de él (un aviso de cuándo se le llamará es mejor que el silencio).
+- Medir el tiempo real desde que entra el contacto hasta la primera respuesta de una persona, no la del correo automático.
+- Si el tiempo de respuesta es de días, arreglarlo antes de traer más contactos: pagar por tráfico que llega frío al comercial es pagar dos veces.
+
 Un canal que trae atención no merece más inversión hasta saber si esa atención llega a oportunidades.
 
 ## 6. Probar variantes

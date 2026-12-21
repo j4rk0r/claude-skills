@@ -32,6 +32,8 @@ Comprobar:
 
 Error típico: tratarla como un prospecto en frío y explicarle su propio problema.
 
+Si es un concurso o una licitación, ver §3.
+
 ### Prioridad 2 · Dolor probado
 Un equipo reconoce algo que ya le afecta: tareas manuales que no escalan, un proveedor que no responde, una limitación de su herramienta, quejas de clientes sobre un proceso concreto.
 
@@ -62,9 +64,21 @@ Señales que parecen intención y no lo son:
 | Ronda de financiación o crecimiento | Tendrán prioridades, no necesariamente la tuya | Una prioridad pública que encaje con lo que haces |
 | Visitó la web o descargó un recurso | Interés por un tema, no por comprarte | Contexto que confirme un proyecto (decisión pendiente, fecha) |
 
-La reserva no se descarta: se revisa cada cierto tiempo buscando una señal nueva.
+La reserva no se descarta. Regla única de recontacto: fecha de recontacto solo si la persona la ha dado; si no, se revisa cuando aparezca una señal nueva.
 
-## 3. Presupuesto: tres estados
+## 3. Antes de que haya demanda expresa: concursos y licitaciones
+
+Un concurso publicado es demanda expresa (prioridad 1), pero con el pliego publicado el margen para diferenciarse es menor: requisitos técnicos, experiencia exigida y peso de cada criterio ya están fijados. Por eso conviene prepararse antes de que salga.
+
+1. **Leer el expediente anterior** en la Plataforma de Contratación del Sector Público (o el perfil del contratante del organismo): quién lo ganó, por qué importe, con qué criterios y cuándo termina el contrato. La fecha de fin dice cuándo es probable el siguiente.
+2. **Preparar ya la solvencia o la clasificación** que se exigió la vez anterior (facturación, trabajos similares acreditados, certificaciones). Es lo que más tarda y lo que más ofertas deja fuera.
+3. **Llegar mientras el organismo aún piensa qué necesita**, por las vías abiertas a todos: consultas preliminares del mercado (LCSP art. 115), jornadas informativas, respuestas a solicitudes de información. Aportar criterio (qué conviene pedir, qué suele quedar fuera, cómo comparar ofertas), nunca pedir ni usar información privilegiada.
+4. **Saber lo que implica participar en consultas previas** (consultas preliminares del art. 115 y participación previa del art. 70 de la LCSP): el órgano de contratación debe compartir con los demás licitadores la información relevante que se haya intercambiado y, si no hay otra forma de garantizar la igualdad, puede excluir a la empresa que participó. Ante la duda, que lo revise quien lleve el cumplimiento.
+5. **Si el concurso ya está publicado**, decidir con frialdad si los criterios dejan opciones reales antes de invertir horas en la oferta. En los contratos de servicios de carácter intelectual (consultoría, ingeniería, arquitectura y similares; comprobar en el pliego si el contrato se califica así) los criterios de calidad pesan al menos el 51 % de la puntuación (LCSP art. 145.4). Ese mínimo solo aplica a esos servicios: en los demás, el peso del precio lo fija el pliego. Cuando aplica, no se compite solo en precio: se compite en la memoria técnica y en la solvencia acreditada.
+
+Otras señales para llegar a tiempo: un plan o presupuesto anual publicado, un contrato que vence, un proyecto piloto anunciado. En empresas privadas que convocan concurso vale lo mismo sin el marco legal: conocerlas antes de que redacten el pliego.
+
+## 4. Presupuesto: tres estados
 
 | Estado | Qué significa | Cómo se trata |
 |---|---|---|
@@ -74,7 +88,7 @@ La reserva no se descarta: se revisa cada cierto tiempo buscando una señal nuev
 
 No hace falta saber la cifra exacta antes de contactar. Sí hace falta no presentar «desconocido» como «confirmado» al priorizar.
 
-## 4. Desempate dentro de un nivel
+## 5. Desempate dentro de un nivel
 
 Pesan, en este orden:
 1. **La operación**: si el problema toca algo que genera ingresos o que no se puede parar.
@@ -83,7 +97,7 @@ Pesan, en este orden:
 
 Pesan poco: el sector por sí solo, el tamaño por sí solo y el aspecto de la web.
 
-## 5. Ficha por empresa (formato de salida)
+## 6. Ficha por empresa (formato de salida)
 
 ```
 Empresa: [nombre]
@@ -93,5 +107,5 @@ Necesidad: expresada / demostrada / inferida
 Presupuesto: confirmado / indicios / desconocido
 Quién decide: [cargo, si se sabe] · Quién lo sufre: [cargo]
 Falta comprobar: [lista corta]
-Decisión: contactar / investigar más / reserva hasta [fecha o evento]
+Decisión: contactar / investigar más / reserva (recontacto en [fecha que dio la persona] o al aparecer una señal nueva)
 ```

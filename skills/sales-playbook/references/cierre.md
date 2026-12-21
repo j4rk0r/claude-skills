@@ -10,14 +10,18 @@ Versión de tienda: «¿Qué gana con esto? [Beneficio principal para su caso], 
 ## 2. Dos comprobaciones y el siguiente paso
 «¿Todo claro hasta aquí?» (sí) y «¿Le queda alguna duda?» (no). Entonces: «Los siguientes pasos son estos».
 
+Los pasos, numerados y con lo que gana el cliente en cada uno: «Primero, firmamos hoy para [ventaja real con fecha]. Segundo, [pago o señal] para programar la entrega. Tercero, el [día] lo tiene instalado». Resumen, dos comprobaciones y pasos: cada parte prepara la siguiente.
+
 ## 3. Cierre asumido
 En lugar de «¿se lo lleva?», indicar: «Buena elección. Se lo preparo ahora mismo. ¿Paga con tarjeta o en efectivo? Acompáñeme, por favor».
 
 ## 4. Pregunta de cierre con alternativa
-Nunca de sí o no: «¿Prefiere la entrega el martes o el jueves?», «¿Tarjeta o transferencia?», «¿Mejor a las 5 o a las 6?».
+Nunca de sí o no, salvo para confirmar una propuesta concreta ya hecha (ver SKILL.md): «¿Prefiere la entrega el martes o el jueves?», «¿Tarjeta o transferencia?», «¿Mejor a las 5 o a las 6?».
+
+Después de decir el precio, va una pregunta de cierre y silencio; el precio no se deja suelto esperando la reacción del cliente: «El conjunto son [importe], con todo lo que hemos visto. ¿Se lo dejo preparado para el martes o le viene mejor el jueves?».
 
 ## 5. Urgencia real con ganancia para el cliente
-Solo si existe de verdad: «Este mes tiene un [X] % de descuento por campaña, que acaba el [fecha]». Presentarlo como lo que gana él, no como presión. Si no hay urgencia real, no se inventa.
+Solo si existe de verdad, y mejor como un extra con fecha que como rebaja: «Si lo dejamos cerrado antes del [fecha], la [instalación] va incluida». Presentarlo como lo que gana él, no como presión; no es una rebaja negociada, es una condición pública con fecha. Si no hay urgencia real, no se inventa.
 
 ## 6. Retar con seguridad
 Cuando el cliente ya ha visto el valor: «Estoy convencido de que este es el momento adecuado, por [razón real: preventa, plazo, disponibilidad]». Sin amenazas ni exageraciones.

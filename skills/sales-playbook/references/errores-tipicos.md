@@ -6,7 +6,8 @@
 | Error | Alternativa |
 |---|---|
 | Disculparse a cada frase («perdone que le moleste»), voz débil | Voz firme; agradecer en lugar de disculparse |
-| Pedir permiso para cerrar o citar («¿le parece?», «¿usted cree?») y aceptar aplazamientos sin fecha | Proponer día y hora con alternativa, y callar |
+| Empezar la respuesta a una objeción con «no» | Empezar agradeciendo o reformulando |
+| Pedir permiso para cerrar o citar («¿le parece?», «¿usted cree?») y aceptar aplazamientos sin fecha | Proponer día y hora con alternativa, y callar; el sí/no solo para confirmar una propuesta concreta ya hecha (ver SKILL.md) |
 | No levantarse ni saludar al cliente; manos a la espalda; saludo telefónico seco | Bienvenida, postura abierta, distancia adecuada |
 | Lenguaje corporal inquieto | Postura estable y tranquila |
 | Prejuzgar por la apariencia | Preguntar primero |
@@ -61,7 +62,7 @@
 | Error | Alternativa |
 |---|---|
 | Seguir hablando cuando el cliente ya ha decidido | Tramitar la compra |
-| Preguntas de cierre de sí o no | Preguntas con alternativa |
+| Preguntas de cierre de sí o no | Preguntas con alternativa, salvo para confirmar una propuesta concreta ya hecha (ver SKILL.md) |
 | Resumir con titubeos y muletillas | Directo y seguro |
 | Dejar ir al cliente sin ofrecer el complemento lógico | Venta cruzada o de mayor gama, sin presión |
 | Terminar sin cierre, sin próximo paso y sin fecha | Regla de salida: cierre, próximo paso con fecha o fecha de recontacto |
@@ -69,11 +70,14 @@
 | No hacer seguimiento | Secuencia de los días 1, 3, 5 y 7 |
 | Seguimientos de recordatorio, súplica o resignados | Mensajes que activan |
 | Dar por perdido a quien no contesta | Seguir con método |
-| WhatsApp: audios largos, bloques de texto, sin pregunta | Audios de 30 s, 2-3 líneas, pregunta final |
+| WhatsApp: audios largos, bloques de texto, sin pregunta ni siguiente paso | Audios de 30 s, 2-3 líneas, pregunta final o siguiente paso concreto |
 | Mensajes largos y formales a quien prefiere lo breve | Corto y en su canal |
 | Copiar y pegar respuestas a los contactos; trabajar por horas, no por objetivos | Mentalidad sénior |
 | Sugerir («¿quiere probárselo?») | Indicar («le saco el modelo para que se lo pruebe») |
-| Dejar la última palabra al cliente sin respuesta | Contestar siempre y terminar en pregunta |
+| Dejar la última palabra al cliente sin respuesta | Contestar siempre: sin pregunta si el cliente cerró el hilo («perfecto, gracias»); con pregunta si la conversación sigue abierta |
+| Terminar con «quedo atento a su respuesta» y nada más | El error no es la fórmula de cortesía, sino que sea el final: añadir una pregunta o un siguiente paso con fecha |
+| Repetir en el seguimiento una cifra que el cliente ya tiene | No repetirla sola; si hay que volver al precio, dentro del bloque de valor y condiciones (`objeciones.md` §20) |
+| Suponer en qué día de la secuencia va un cliente | Preguntarlo o escribir [día N] |
 | Audios sin estructura | Tres puntos y «¿me lo confirma?» |
 | Llamar desde otro número a quien no contesta | Mensaje corto y simpático antes de la llamada |
 
@@ -86,4 +90,4 @@
 | Mala cara al recibir; juzgar al cliente con prisa | Tratar a cada uno como el primero del día |
 
 ## Lista rápida para revisar a un comercial
-Rebaja sin que se lo pidan, ruega en el seguimiento, enumera funciones, se disculpa al llamar, cierra preguntando «¿le parece?», cuelga sin fecha. Si aparece alguno, es el primer punto a entrenar.
+Rebaja sin que se lo pidan, ruega en el seguimiento, enumera funciones, se disculpa al llamar, cierra preguntando «¿le parece?» (salvo para confirmar una propuesta concreta ya hecha; ver SKILL.md), cuelga sin fecha. Si aparece alguno, es el primer punto a entrenar.

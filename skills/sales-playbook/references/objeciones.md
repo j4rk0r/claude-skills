@@ -1,8 +1,8 @@
 # Objeciones
 
-Principio general: una objeción es información, no un ataque. Conoce las diez más frecuentes de tu sector y ten las respuestas preparadas antes de salir a vender. Tras resolver una: «¿Todo claro hasta aquí? ¿Alguna otra duda? Entonces, los siguientes pasos son…».
+Principio general: una objeción es información, no un ataque. Conoce las diez más frecuentes de tu sector y ten las respuestas preparadas y ensayadas en voz alta antes de salir a vender: quien tiene dos o tres respuestas improvisa; quien ha practicado muchas encuentra la que encaja. Tras resolver una: «¿Todo claro hasta aquí? ¿Alguna otra duda? Entonces, los siguientes pasos son…».
 
-Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
+Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás. Y no empezar la respuesta con «no» («no, mire…», «no es así»): suena a discusión aunque lo que siga sea bueno; se empieza agradeciendo o reformulando.
 
 ## Resumen
 
@@ -30,10 +30,11 @@ Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
 | «¿Cuánto cuesta?» por mensaje, sin más | Aún no hay valor percibido | Las cuatro piezas: precio orientativo, oportunidad, urgencia real y pregunta | §20 |
 | «Lo estoy viendo, ya me animaré» | Aplazamiento con buenas palabras | Nombrar el aplazamiento con tacto y dar fecha con salida fácil | §21 |
 | «Lo estoy comparando con [competidor]» | Comparación abierta | Reconocer la otra opción y diferenciar con tres razones de su caso | §22 |
-| «Hemos elegido a otro» | Venta perdida | Agradecer, preguntar qué faltó y dejar la puerta abierta | §23 |
+| «Hemos elegido a otro» / «no» final | Venta perdida | Agradecer, preguntar qué faltó y dejar la puerta abierta | §23 |
 | «Me han dicho que lo vuestro no es bueno» | Prejuicio o mala experiencia ajena | Ponerse en su lugar y contar lo que sí es cierto | §24 |
 | «No sé cuál elegir, deme tiempo» | Exceso de opciones | Resumir cuál encaja con lo que dijo y proponer el paso | §25 |
 | «Mándeme toda la información» | Forma educada de cerrar la conversación | Pedir permiso para entender antes de enviar nada | §26 |
+| «Voy a seguir mirando» / «me voy a comparar» | Duda sin resolver o busca más barato | Ayudarle a decidir allí mismo, sin retenerle | §27 |
 
 ## 1. «Es caro» / «el precio es muy alto»
 
@@ -49,6 +50,19 @@ Antes de cualquier técnica: no prejuzgar y averiguar qué hay detrás.
 - Comprensión: «¿Le ha quedado claro que somos los únicos que [diferencial]?».
 - Confianza: «¿Hay algo de la propuesta que le genere dudas? ¿Qué le haría sentirse más seguro?» (confianza en la marca, en el producto o en ti).
 - Presupuesto: «¿Cómo encaja este importe con lo que tenían previsto?».
+
+**Elegir la técnica según dónde está la duda:**
+- **Comprensión** (no ha entendido en qué sois distintos): repetir el diferencial verdadero con una evidencia (caso, demostración, dato real) o un reencuadre («No es [producto], es [lo que consigue]»).
+- **Confianza** (no se fía o teme algo): garantía real, proceso verificable, prueba social cierta o «lo que queremos evitarle es… y para evitarlo hacemos…».
+- **Presupuesto, a un particular:** las cuatro salidas de abajo, preparadas antes y sin tocar el precio de entrada.
+- **Presupuesto, a una empresa** (cuota, contrato, servicio): no las salidas de particular.
+  1. Agradecer, conectar y preguntar (arriba).
+  2. Confirmar que es de verdad presupuesto: «Si el importe encajara, ¿hay algo más que les impida avanzar?».
+  3. Retorno en el indicador del cliente, no en el precio: «Hoy su [indicador] está en [valor real]; con esto el objetivo es [valor] en [plazo], según [caso o prueba real]».
+  4. Valor total: precio + mantenimiento + soporte + riesgo evitado (`argumentacion-y-diferenciacion.md` §13).
+  5. Con finanzas, añadir sin mover el precio: algo que no han pedido y les interesa (`negociacion-y-precio.md` §5 y §9).
+  6. Si hay que mover algo, ceder o conceder dentro del margen preparado (plazo, fases, extras, garantía), en la misma reunión y sin ir al jefe (`negociacion-y-precio.md` §4-6).
+- **Retar o ir directo** (`cierre.md` §6-7) solo cuando ya se han puesto argumentos fuertes y ciertos; si no, resumen de lo que gana y siguiente paso.
 
 **B2C, cuatro salidas sin tocar el precio de entrada:**
 1. Venta combinada: «Si lo combina con [complemento], el conjunto le sale mejor».
@@ -141,6 +155,8 @@ Si sigue sin decidir: acordar fecha y hora de la siguiente conversación.
 
 Ejemplo: «Depende de lo que necesite: va desde [importe] hasta [importe]. Este mes, además, incluimos [extra real] hasta el [día]. Para darle el precio exacto, ¿para cuántas personas sería?».
 
+Si el cliente ya tiene la cifra, en el seguimiento no se le repite sola; si hay que volver al precio, va dentro de este mismo bloque de valor y condiciones.
+
 ## 21. «Lo estoy viendo, ya me animaré» (por mensaje o audio)
 **Diagnóstico.** Aplazamiento con buenas palabras. Insistir lo aleja; no hacer nada lo pierde.
 **Respuesta:** repetir su frase, nombrar con tacto que es un aplazamiento, recordar lo que le sigue costando no resolverlo y cerrar con una fecha y una salida fácil: «Me dice que lo está viendo y lo entiendo. A veces "ya me animaré" se queda en nunca y el problema de [lo que contó] sigue ahí. Le propongo una cosa: si antes del [día] no tengo noticias suyas, lo doy por cerrado y no le insisto más. ¿Le parece justo?». Sin presión: la salida fácil es lo que hace que conteste.
@@ -149,8 +165,9 @@ Ejemplo: «Depende de lo que necesite: va desde [importe] hasta [importe]. Este 
 **Diagnóstico.** Comparación abierta; aún no ha decidido.
 **Respuesta:** reconocer y diferenciar, sin atacar: «Es una buena opción, hace bien en compararla. Para su caso, hay tres cosas que le conviene mirar. Primero, [diferencia real 1]. Segundo, [diferencia 2]. Tercero, [diferencia 3]. Elija la que más le convenga; si es la nuestra, aquí estamos». Las tres razones salen de lo que contó, no del catálogo.
 
-## 23. «Hemos elegido a otro»
+## 23. «Hemos elegido a otro» / el «no» final
 **Respuesta:** «Gracias por decírmelo, lo valoro. Se puede perder una venta, pero no quiero perder al cliente. ¿Me permite una pregunta? ¿Qué no hicimos lo bastante bien?». Escuchar sin justificarse, agradecer y dejar la puerta abierta: «Si en algún momento algo no sale como esperaba, aquí estoy». Anotar el motivo: es un dato para la siguiente venta.
+**Ante un «no» sin más:** «Gracias por decírmelo; me ayuda a entender cómo ayudarle mejor. ¿Hay alguna otra manera en que le pueda ayudar?». A veces aparece otra necesidad, y si no, la relación queda bien.
 
 ## 24. «Me han dicho que lo vuestro no es bueno»
 **Diagnóstico.** Prejuicio, rumor o una experiencia ajena. Discutir lo refuerza.
@@ -163,3 +180,8 @@ Ejemplo: «Depende de lo que necesite: va desde [importe] hasta [importe]. Este 
 ## 26. «Mándeme toda la información»
 **Diagnóstico.** A menudo es una forma educada de terminar. Enviar el catálogo entero es perderlo.
 **Respuesta:** «Por supuesto. Para enviarle lo que de verdad le sirva y no un dosier genérico, ¿me permite un par de preguntas rápidas?». Con lo que diga, enviar solo lo suyo y acordar cuándo se comenta.
+
+## 27. «Voy a seguir mirando» / «me voy a comparar»
+**Diagnóstico.** Queda una duda sin resolver o busca un precio más bajo. Si se va sin decidir, compara con la cifra en la cabeza y sin el valor, y a menudo no vuelve.
+**Respuesta:** ayudarle a decidir allí mismo, sin retenerle: «Me parece bien que compare. Para que lo haga con todo, ¿qué es lo que le haría decidirse por uno u otro?». Con lo que diga, resumir lo que encaja con su caso y lo que debe mirar en las demás opciones (coste total, garantía, plazo), y proponer el paso: «Si quiere, se lo dejo reservado hasta el [día] y lo compara con calma».
+Solo si es cierto en ese negocio, se puede contar lo que suele pasar: «Muchos clientes se van a comparar y vuelven al final del día, cuando ya no queda [lo que buscaba]». Si no consta, no se dice. Si aun así se va, que se lleve la información por escrito y una buena impresión: es una venta planificada, no perdida.

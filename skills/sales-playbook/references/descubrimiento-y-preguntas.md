@@ -5,6 +5,8 @@ Primero conectar, después diagnosticar. Las preguntas generan confianza y dan e
 ## 1. Preguntar, filtrar, adaptar
 Recoger información, entender la situación y, de todo lo que sabes del producto, elegir solo lo que encaja con ese cliente, hasta que sienta que está pensado para él. Vale igual para un electrodoméstico, un coche, una vivienda o un servicio B2B. Lo que no le importa sobra (dónde se fabrica, cuántos colores hay).
 
+Cuando el cliente habla, te está diciendo cómo quiere que le vendas: qué palabras usa, qué le preocupa, qué formato prefiere. Con un buen diagnóstico, la presentación dedica la mayor parte (en torno al 80 %) a lo que a él le interesa, dicho como lo quiere oír, y solo el resto a lo general del producto.
+
 ## 2. Venta directa: dos preguntas antes de argumentar
 1. **Pedir permiso para preguntar:** «Encantado de ayudarle. ¿Me permite primero dos preguntas para recomendarle bien?».
 2. **El nombre**, con una razón: «Me llamo [nombre], ¿y usted?».
@@ -50,6 +52,7 @@ Lanzar una propuesta sin saber si el otro está interesado o en qué condiciones
 ## 11. B2B: venta consultiva
 - Averiguar si es una organización con procesos formales y evaluadores expertos o un comprador rápido centrado en precio o en especialización.
 - **Mapear el grupo de compra:** quién decide, quién usa, quién filtra, quién influye y quién tramita. Quién puede vetar y qué área tiene más urgencia. Con eso se decide a quién emocionar, a quién dar datos y con quién cerrar. Se combina bien con BANT (presupuesto, autoridad, necesidad, plazo).
+- **Abrir la reunión pidiendo sus consultas,** antes de presentar: «Esta reunión es para ver cómo podemos ayudarles; antes de enseñarles nada, me gustaría hacerles unas preguntas para saber hasta qué punto encaja con lo que necesitan».
 - **Interés de cada área:** personas (método, comunicación, seguridad); finanzas (precio y coste total); el área usuaria (que funcione y dé resultados); dirección (visión a largo plazo).
 
 ## 12. Antipatrón
@@ -61,6 +64,7 @@ Hace que el cliente se imagine con el resultado y cuente qué le importa: «Si e
 ## 14. Justificar las preguntas y pedir detalle
 - Explicar por qué se pregunta: «Cuanto más me cuente, mejor le puedo ayudar».
 - Palabras que invitan a extenderse: «detálleme», «cuénteme todo aquello que», «¿qué más?».
+- **Preguntas puente** para que siga hablando sin interrogarle: «¿Y eso por qué?», «¿Cómo le gustaría que fuera?», «Ayúdeme con eso, me interesa».
 - Una pregunta de uso suele justificar la gama superior: «¿Cuántas horas al día lo va a usar?». Si la respuesta lo pide, se recomienda con su motivo.
 
 ## 15. Señales de interés
